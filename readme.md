@@ -1,3 +1,5 @@
+All the runnable files are in /src
+
 # Multi-Hop RAG over IPL Cricket Data
 
 A multi-hop Retrieval-Augmented Generation system that answers analytical
