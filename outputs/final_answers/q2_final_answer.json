@@ -1,0 +1,239 @@
+{
+  "question_id": "q2",
+  "model": "llama-3.3-70b-versatile",
+  "original_question": "Find the match where momentum shifted most dramatically according to your pressure index. What does the Wikipedia season article say about that match and does it align with what your index found?",
+  "final_answer": "Final Answer:\nThe match where momentum shifted most dramatically according to the pressure index is the 2025 IPL match 1473503 between Royal Challengers Bengaluru and Sunrisers Hyderabad, with a momentum shift score of 27.6433. The Wikipedia season article does not directly mention this specific match, but it provides context about the 2025 Indian Premier League season, stating that it began on 22 March and was held across 13 venues before being suspended and then resumed from 17 May. \n\nStructured Evidence Used:\nThe key structured data points used are from the \"top_match\" section, specifically the match_id (1473503), season (2025), momentum_shift_score (27.6433), and the context deliveries that show the pressure index before and after the momentum shift.\n\nWikipedia Evidence Used:\nThe Wikipedia context used is indirect and weak, primarily from Chunk 4 (2025 Indian Premier League), which provides general information about the 2025 IPL season but does not specifically discuss the match in question. Other chunks provide information about the teams involved but do not directly relate to the match or the momentum shift.\n\nConfidence:\nMedium, because while the structured evidence clearly identifies the match with the most dramatic momentum shift, the Wikipedia context does not directly support or refute this finding due to its indirect nature.\n\nRetrieval Trace:\nThe structured evidence used includes the \"top_match\" and its context deliveries from the provided Cricsheet data. The Wikipedia chunks used were primarily Chunk 4 for season context and other chunks for team background, but these were not directly relevant to the specific match or momentum shift. The retrieved evidence was not entirely sufficient because the Wikipedia context does not specifically address the match or the momentum shift event.",
+  "inputs": {
+    "structured_json": "outputs\\retrieval_inputs\\q2_structured_output.json",
+    "retrieved_chunks_json": "outputs\\retrieved_chunks\\q2_top_5_chunks.json"
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "q2_pages_1_0",
+      "text": "The Royal Challengers Bengaluru, also known as RCB, formerly the Royal Challengers Bangalore, are a professional Twenty20 cricket team based in Bengaluru, Karnataka, that competes in the Indian Premier League (IPL).\nThey won their first title in 2025 and their second title in 2026. The team finished as the runners-up on three occasions in 2009, 2011, and 2016, and have also qualified for the playoffs in eleven of the nineteen seasons.\nAs of 2026, the team is captained by Rajat Patidar and coached by Andy Flower. The franchise has competed in the Champions League Twenty20, finishing as runners-up in the 2011 season. As of 2024, RCB's brand value was estimated at $117 million, making it one of the most valuable IPL brands.",
+      "metadata": {
+        "resolution_method": "manual_alias",
+        "source_file": "q2_pages.json",
+        "resolved_title": "Royal Challengers Bengaluru",
+        "generated_query": "Royal Challengers Bengaluru 2025 season",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru",
+        "source_type": "team",
+        "reason": "Understand team performance in the 2025 season",
+        "question_id": "q2",
+        "chunk_index": 0,
+        "wikipedia_title": "Royal Challengers Bengaluru",
+        "target_entity": "Royal Challengers Bengaluru"
+      },
+      "triggered_by_query": "Royal Challengers Bengaluru 2025 season",
+      "target_source_type": "team",
+      "target_entity": "Royal Challengers Bengaluru",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q2"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "team"
+            }
+          }
+        ]
+      },
+      "distance": 0.3106426000595093,
+      "vector_similarity": 0.6893573999404907,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "indian premier league",
+        "ipl",
+        "franchise"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0793573999404906,
+      "mmr_score": 0.6,
+      "max_similarity_to_selected": 0.0
+    },
+    {
+      "chunk_id": "q2_pages_2_0",
+      "text": "The Sunrisers Hyderabad are a professional Twenty20 cricket team based in Hyderabad, Telangana, that competes in the Indian Premier League (IPL) . The franchise is owned by Kalanithi Maran of Sun Group and was founded in 2013 after the Hyderabad-based Deccan Chargers in erstwhile United Andhra Pradesh were terminated by the IPL. The team is coached by Daniel Vettori and captained by Pat Cummins. The home ground of the team is Rajiv Gandhi International Cricket Stadium.",
+      "metadata": {
+        "source_file": "q2_pages.json",
+        "generated_query": "Sunrisers Hyderabad 2025 IPL match 1473503",
+        "chunk_index": 0,
+        "reason": "Find team-specific information about the match",
+        "resolution_method": "manual_alias",
+        "resolved_title": "Sunrisers Hyderabad",
+        "source_type": "team",
+        "target_entity": "Sunrisers Hyderabad",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad",
+        "wikipedia_title": "Sunrisers Hyderabad",
+        "question_id": "q2"
+      },
+      "triggered_by_query": "Sunrisers Hyderabad 2025 IPL match 1473503",
+      "target_source_type": "team",
+      "target_entity": "Sunrisers Hyderabad",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q2"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "team"
+            }
+          }
+        ]
+      },
+      "distance": 0.34908628463745117,
+      "vector_similarity": 0.6509137153625488,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "indian premier league",
+        "ipl",
+        "franchise"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0409137153625487,
+      "mmr_score": 0.3512,
+      "max_similarity_to_selected": 0.4476
+    },
+    {
+      "chunk_id": "q2_pages_2_2",
+      "text": ". The team also holds the record for the highest-ever IPL total with 287 runs and holds many IPL batting records. David Warner is the leading run scorer for the team, having won the Orange Cap three times, in 2015, 2017, and 2019. Bhuvneshwar Kumar is the leading wicket-taker having won the Purple Cap twice, in 2016 and 2017. The COVID-19 pandemic impacted the brand value of the Sunrisers Hyderabad which saw a decline of 4 % to US$57.4 million in 2020 as the overall brand value of the IPL decreased to US$4.4 billion, according to Brand Finance.",
+      "metadata": {
+        "source_file": "q2_pages.json",
+        "wikipedia_title": "Sunrisers Hyderabad",
+        "source_type": "team",
+        "chunk_index": 2,
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad",
+        "resolution_method": "manual_alias",
+        "reason": "Find team-specific information about the match",
+        "generated_query": "Sunrisers Hyderabad 2025 IPL match 1473503",
+        "target_entity": "Sunrisers Hyderabad",
+        "question_id": "q2",
+        "resolved_title": "Sunrisers Hyderabad"
+      },
+      "triggered_by_query": "Sunrisers Hyderabad 2025 IPL match 1473503",
+      "target_source_type": "team",
+      "target_entity": "Sunrisers Hyderabad",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q2"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "team"
+            }
+          }
+        ]
+      },
+      "distance": 0.405040442943573,
+      "vector_similarity": 0.594959557056427,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "batting",
+        "runs",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.984959557056427,
+      "mmr_score": 0.1397,
+      "max_similarity_to_selected": 0.7227
+    },
+    {
+      "chunk_id": "q2_pages_0_0",
+      "text": "The 2025 Indian Premier League, also known as IPL 18 and branded as TATA IPL 2025, was the 18th edition of the Indian Premier League, a professional Twenty20 cricket league. The tournament featured 10 teams competing in 74 matches. It began on 22 March and was held across 13 venues before being suspended on 9 May due to the 2025 India–Pakistan crisis. The matches resumed from 17 May across six venues, with the final rescheduled from 25 May to 3 June.",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/2025_Indian_Premier_League",
+        "source_type": "season",
+        "source_file": "q2_pages.json",
+        "resolution_method": "exact_title",
+        "chunk_index": 0,
+        "reason": "Retrieve season article context about the specific match",
+        "wikipedia_title": "2025 Indian Premier League",
+        "generated_query": "2025 Indian Premier League Royal Challengers Bengaluru vs Sunrisers Hyderabad",
+        "resolved_title": "2025 Indian Premier League",
+        "target_entity": "2025 Indian Premier League",
+        "question_id": "q2"
+      },
+      "triggered_by_query": "2025 Indian Premier League Royal Challengers Bengaluru vs Sunrisers Hyderabad",
+      "target_source_type": "season",
+      "target_entity": "2025 Indian Premier League",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q2"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "season"
+            }
+          }
+        ]
+      },
+      "distance": 0.37532567977905273,
+      "vector_similarity": 0.6246743202209473,
+      "keyword_score": 2,
+      "matched_keywords": [
+        "indian premier league",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.9346743202209473,
+      "mmr_score": 0.1146,
+      "max_similarity_to_selected": 0.5574
+    },
+    {
+      "chunk_id": "q2_pages_2_40",
+      "text": "During the 2019 season, Rajiv Gandhi International Cricket Stadium was selected to host the IPL final after the BCCI decided to shift the match from M. A. Chidambaram Stadium in Chennai after TNCA failed to secure permission to open three locked stands for the match. Hyderabad Cricket Association won the award for best ground and pitch during the IPL 2019 and IPL 2024 seasons.\nDuring the 2025 season, the Sunrisers Hyderabad reportedly threatened to pull out of Hyderabad and host their home matches at another venue after news reports indicated the dispute with the owners and the then Hyderabad Cricket Association president regarding complimentary ticket distribution and IPL ticket scam before the matter got sorted and SRH continued to play their home matches as scheduled.",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad",
+        "wikipedia_title": "Sunrisers Hyderabad",
+        "source_type": "team",
+        "reason": "Find team-specific information about the match",
+        "target_entity": "Sunrisers Hyderabad",
+        "source_file": "q2_pages.json",
+        "resolved_title": "Sunrisers Hyderabad",
+        "chunk_index": 40,
+        "question_id": "q2",
+        "resolution_method": "manual_alias",
+        "generated_query": "Sunrisers Hyderabad 2025 IPL match 1473503"
+      },
+      "triggered_by_query": "Sunrisers Hyderabad 2025 IPL match 1473503",
+      "target_source_type": "team",
+      "target_entity": "Sunrisers Hyderabad",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q2"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "team"
+            }
+          }
+        ]
+      },
+      "distance": 0.2750486731529236,
+      "vector_similarity": 0.7249513268470764,
+      "keyword_score": 1,
+      "matched_keywords": [
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.9549513268470764,
+      "mmr_score": 0.0849,
+      "max_similarity_to_selected": 0.7236
+    }
+  ]
+}

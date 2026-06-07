@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "question_id": "q1",
+      "k": 5,
+      "strict_precision_at_k": 0.4,
+      "soft_precision_at_k": 0.5
+    },
+    {
+      "question_id": "q2",
+      "k": 5,
+      "strict_precision_at_k": 0.0,
+      "soft_precision_at_k": 0.4
+    },
+    {
+      "question_id": "q3",
+      "k": 5,
+      "strict_precision_at_k": 0.2,
+      "soft_precision_at_k": 0.6
+    },
+    {
+      "question_id": "q4",
+      "k": 5,
+      "strict_precision_at_k": 0.4,
+      "soft_precision_at_k": 0.7
+    },
+    {
+      "question_id": "q5",
+      "k": 5,
+      "strict_precision_at_k": 0.6,
+      "soft_precision_at_k": 0.7
+    }
+  ],
+  "mean_strict_precision_at_k": 0.32,
+  "mean_soft_precision_at_k": 0.58
+}

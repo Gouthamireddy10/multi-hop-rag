@@ -1,0 +1,237 @@
+{
+  "question_id": "q1",
+  "model": "llama-3.3-70b-versatile",
+  "original_question": "Which IPL team has been most dependent on a single bowler in death overs across the 3 chosen seasons, and what does that bowler's Wikipedia page reveal about how they developed as a death-over specialist?",
+  "final_answer": "Final Answer:\nThe Mumbai Indians have been most dependent on a single bowler, JJ Bumrah, in death overs across the 3 chosen seasons, with a dependency score of 0.3151. Bumrah has bowled 277 death balls, accounting for 26.36% of the team's death balls, and taken 22 wickets, which is 25.58% of the team's death wickets. According to his Wikipedia page, Bumrah's unorthodox action and ability to generate high pace make him effective in death overs, and he often bowls outside the off-stump, yorkers, and short length balls.\n\nStructured Evidence Used:\nThe key structured data points used are: \n- JJ Bumrah's dependency score of 0.3151, \n- his death ball share of 0.2636, \n- his death wicket share of 0.2558, \n- the number of death balls he bowled (277), and \n- the number of death wickets he took (22).\n\nWikipedia Evidence Used:\nThe key Wikipedia chunks used are Chunk 1, which describes Bumrah's bowling style and action, and Chunk 4, which provides additional context on his bowling technique. The Wikipedia context is direct and supports the explanation of Bumrah's effectiveness in death overs.\n\nConfidence:\nHigh, because the structured evidence provides clear metrics on Bumrah's performance in death overs, and the Wikipedia context offers direct and relevant information on his bowling style and technique.\n\nRetrieval Trace:\nThe retrieval trace includes: \n- using the structured evidence from the \"candidates\" section, specifically the metrics for JJ Bumrah, \n- retrieving Wikipedia chunks related to JJ Bumrah's bowling style and technique (Chunks 1 and 4), \n- and finding that the retrieved evidence was sufficient to answer the question.",
+  "inputs": {
+    "structured_json": "outputs\\retrieval_inputs\\q1_structured_output.json",
+    "retrieved_chunks_json": "outputs\\retrieved_chunks\\q1_top_5_chunks.json"
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "q1_pages_0_44",
+      "text": "Bowling style\nBumrah gained prominence with his unorthodox action and hyperextended elbows. His run-up is short, the first part of which consists of small, stuttering strides. He has an anomalous, stiff-armed action yet generates high pace, and his unusual point of release makes it difficult for batters to read his bowling. Accordingly, the Indian team often uses him in powerplay and death overs. He bowls outside the off-stump, yorkers and short length balls frequently. According to former international bowler Shoaib Akhtar, Bumrah's bowling action has the potential to cause back injuries. Bumrah's front-on bowling action means that bowlers like him generate speed primarily from their shoulders and back, increasing the risk of injury.",
+      "metadata": {
+        "chunk_index": 44,
+        "question_id": "q1",
+        "resolved_title": "Jasprit Bumrah",
+        "source_file": "q1_pages.json",
+        "reason": "To understand how JJ Bumrah developed as a death-over specialist",
+        "generated_query": "JJ Bumrah death overs bowling strategy",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Jasprit_Bumrah",
+        "source_type": "player",
+        "resolution_method": "manual_alias",
+        "target_entity": "JJ Bumrah",
+        "wikipedia_title": "Jasprit Bumrah"
+      },
+      "triggered_by_query": "JJ Bumrah death overs bowling strategy",
+      "target_source_type": "player",
+      "target_entity": "JJ Bumrah",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q1"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.304252564907074,
+      "vector_similarity": 0.695747435092926,
+      "keyword_score": 2,
+      "matched_keywords": [
+        "batter",
+        "powerplay"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.005747435092926,
+      "mmr_score": 0.6,
+      "max_similarity_to_selected": 0.0
+    },
+    {
+      "chunk_id": "q1_pages_1_22",
+      "text": "In the 2026 season, Mumbai Indians entered the tournament with Hardik Pandya continuing as captain. The team retained key players including Rohit Sharma, Jasprit Bumrah, and Suryakumar Yadav. The franchise strengthened its squad with the return of Trent Boult and the acquisition of Shardul Thakur during the player auction. The team aimed to rebuild after inconsistent performances in previous seasons while maintaining its core leadership group. The team clenched a dominating 6 wicket victory against the Kolkata Knight Riders, chasing down 221 runs in 19.1 overs. The team had won their opening match after 14 whole years, breaking the opening game jinx.",
+      "metadata": {
+        "generated_query": "Mumbai Indians bowling performance in death overs",
+        "resolution_method": "manual_alias",
+        "target_entity": "Mumbai Indians",
+        "source_type": "team",
+        "source_file": "q1_pages.json",
+        "wikipedia_title": "Mumbai Indians",
+        "reason": "To analyze the team's dependence on a single bowler in death overs",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Mumbai_Indians",
+        "resolved_title": "Mumbai Indians",
+        "chunk_index": 22,
+        "question_id": "q1"
+      },
+      "triggered_by_query": "Mumbai Indians bowling performance in death overs",
+      "target_source_type": "team",
+      "target_entity": "Mumbai Indians",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q1"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "team"
+            }
+          }
+        ]
+      },
+      "distance": 0.4118163585662842,
+      "vector_similarity": 0.5881836414337158,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "opening",
+        "runs",
+        "franchise"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.9781836414337158,
+      "mmr_score": 0.3763,
+      "max_similarity_to_selected": 0.4487
+    },
+    {
+      "chunk_id": "q1_pages_1_17",
+      "text": "The 2019 season saw Mumbai Indians clinch a record-breaking fourth title by defeating Chennai Super Kings in the final by just one run. The match concluded with a dramatic final delivery where Lasith Malinga trapped Shardul Thakur lbw, with Chennai requiring two runs to win. During the league stage, several individual records were set, including Alzarri Joseph recording the best bowling figures in IPL history (6/12) on his debut against Sunrisers Hyderabad. Additionally, Hardik Pandya recorded the season's fastest fifty (off 17 balls) during a 91-run innings against Kolkata Knight Riders.",
+      "metadata": {
+        "reason": "To analyze the team's dependence on a single bowler in death overs",
+        "source_file": "q1_pages.json",
+        "chunk_index": 17,
+        "target_entity": "Mumbai Indians",
+        "resolution_method": "manual_alias",
+        "question_id": "q1",
+        "source_type": "team",
+        "wikipedia_title": "Mumbai Indians",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Mumbai_Indians",
+        "generated_query": "Mumbai Indians bowling performance in death overs",
+        "resolved_title": "Mumbai Indians"
+      },
+      "triggered_by_query": "Mumbai Indians bowling performance in death overs",
+      "target_source_type": "team",
+      "target_entity": "Mumbai Indians",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q1"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "team"
+            }
+          }
+        ]
+      },
+      "distance": 0.4003780484199524,
+      "vector_similarity": 0.5996219515800476,
+      "keyword_score": 2,
+      "matched_keywords": [
+        "runs",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.9096219515800477,
+      "mmr_score": 0.1785,
+      "max_similarity_to_selected": 0.6681
+    },
+    {
+      "chunk_id": "q1_pages_0_50",
+      "text": "Mumbai Indians bowling coach and former New Zealand fast bowler Shane Bond said: \"Boom's action, though unique, is repeatable. He has great control.\" Former Indian fast bowler Ashish Nehra also commented on Bumrah's bowling action, stating, \"What you do in 75–80% of your run-up, nothing matters. It's the last 15–20%, the last four-five steps, which is the main thing. That is bowling. Bumrah runs differently, but in his last three-four steps – he is loading, front leg, back leg, everything is in alignment, and he is quick through the air.\"",
+      "metadata": {
+        "reason": "To understand how JJ Bumrah developed as a death-over specialist",
+        "generated_query": "JJ Bumrah death overs bowling strategy",
+        "target_entity": "JJ Bumrah",
+        "wikipedia_title": "Jasprit Bumrah",
+        "chunk_index": 50,
+        "source_file": "q1_pages.json",
+        "source_type": "player",
+        "question_id": "q1",
+        "resolution_method": "manual_alias",
+        "resolved_title": "Jasprit Bumrah",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+      },
+      "triggered_by_query": "JJ Bumrah death overs bowling strategy",
+      "target_source_type": "player",
+      "target_entity": "JJ Bumrah",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q1"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.31381213665008545,
+      "vector_similarity": 0.6861878633499146,
+      "keyword_score": 1,
+      "matched_keywords": [
+        "runs"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.9161878633499145,
+      "mmr_score": 0.1365,
+      "max_similarity_to_selected": 0.7996
+    },
+    {
+      "chunk_id": "q1_pages_1_15",
+      "text": "In 2015, Mumbai Indians mirrored their previous year's start by losing four consecutive early matches. Despite losing Aaron Finch and Corey Anderson to injury, the team found success with the opening pair of Lendl Simmons and Parthiv Patel, supported by the arrival of pace bowler Mitchell McClenaghan. Mumbai won nine of their final ten games, culminating in a 41-run victory over Chennai Super Kings in the final to secure their second IPL title.",
+      "metadata": {
+        "resolution_method": "manual_alias",
+        "reason": "To analyze the team's dependence on a single bowler in death overs",
+        "chunk_index": 15,
+        "resolved_title": "Mumbai Indians",
+        "generated_query": "Mumbai Indians bowling performance in death overs",
+        "target_entity": "Mumbai Indians",
+        "question_id": "q1",
+        "wikipedia_title": "Mumbai Indians",
+        "source_file": "q1_pages.json",
+        "source_type": "team",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Mumbai_Indians"
+      },
+      "triggered_by_query": "Mumbai Indians bowling performance in death overs",
+      "target_source_type": "team",
+      "target_entity": "Mumbai Indians",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q1"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "team"
+            }
+          }
+        ]
+      },
+      "distance": 0.4205717444419861,
+      "vector_similarity": 0.5794282555580139,
+      "keyword_score": 2,
+      "matched_keywords": [
+        "opening",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.889428255558014,
+      "mmr_score": 0.1235,
+      "max_similarity_to_selected": 0.7245
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Shubman Gill": {
+    "source_type": "player",
+    "resolved_title": "Shubman Gill",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Shubman_Gill"
+  },
+  "JC Buttler": {
+    "source_type": "player",
+    "resolved_title": "Jos Buttler",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Jos_Buttler"
+  },
+  "V Kohli": {
+    "source_type": "player",
+    "resolved_title": "Virat Kohli",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
+  }
+}

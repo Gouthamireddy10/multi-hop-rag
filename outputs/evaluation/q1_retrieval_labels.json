@@ -1,0 +1,32 @@
+{
+  "question_id": "q1",
+  "question": "Which IPL team has been most dependent on a single bowler in death overs across your 3 chosen seasons, and what does that bowler's Wikipedia page reveal about how they developed as a death-over specialist?",
+  "target_entities": ["Mumbai Indians", "JJ Bumrah"],
+  "labels": [
+    {
+      "chunk_id": "q1_pages_0_44",
+      "label": 1.0,
+      "reason": "Jasprit Bumrah player page content directly discussing his bowling style/development - exactly the 'how he developed as a death-over specialist' angle the question asks for."
+    },
+    {
+      "chunk_id": "q1_pages_1_22",
+      "label": 0.5,
+      "reason": "Mumbai Indians team page, but content is recent/2026-season news rather than material that helps explain bowler dependency in death overs across the chosen seasons - tangential team background only."
+    },
+    {
+      "chunk_id": "q1_pages_0_50",
+      "label": 1.0,
+      "reason": "Second Bumrah player-page chunk with bowling style/career development detail - directly supports the 'Wikipedia reveals about development' half of the question."
+    },
+    {
+      "chunk_id": "q1_pages_1_17",
+      "label": 0.0,
+      "reason": "Mumbai Indians team-history chunk (older season recap) with no connection to death-overs bowling dependency or to Bumrah specifically - off-target team trivia."
+    },
+    {
+      "chunk_id": "q1_pages_1_15",
+      "label": 0.0,
+      "reason": "Another generic Mumbai Indians historical/season chunk; doesn't address death-over bowling, Bumrah, or anything the question is chaining toward."
+    }
+  ]
+}

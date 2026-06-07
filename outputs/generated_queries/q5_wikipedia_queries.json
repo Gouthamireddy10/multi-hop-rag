@@ -1,0 +1,31 @@
+{
+  "original_question": "Build a pressure-proof opening pair from your 3 seasons using your pressure index. Justify each selection with at least 2 data points per player one from Cricsheet stats, one from their Wikipedia page.",
+  "detected_entities": {
+    "players": [],
+    "teams": [],
+    "years": [],
+    "matches": [],
+    "venues": []
+  },
+  "generated_queries": [
+    {
+      "query": "Shubman Gill batting style",
+      "target_source_type": "player",
+      "target_entity": "Shubman Gill",
+      "reason": "To find information about Shubman Gill's batting style on his Wikipedia page"
+    },
+    {
+      "query": "JC Buttler IPL career",
+      "target_source_type": "player",
+      "target_entity": "JC Buttler",
+      "reason": "To find information about JC Buttler's IPL career on his Wikipedia page"
+    },
+    {
+      "query": "V Kohli opening batter role",
+      "target_source_type": "player",
+      "target_entity": "V Kohli",
+      "reason": "To find information about V Kohli's experience as an opening batter on his Wikipedia page"
+    }
+  ],
+  "model": "llama-3.3-70b-versatile"
+}

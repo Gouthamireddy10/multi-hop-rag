@@ -1,0 +1,94 @@
+{
+    "question_id": "q1",
+    "question": "Which IPL team has been most dependent on a single bowler in death overs across the 3 chosen seasons, and what does that bowler's Wikipedia page reveal about how they developed as a death-over specialist?",
+    "structured_source": "data\\processed\\deliveries_with_pressure_index.csv",
+    "method": {
+        "death_overs_definition": "over >= 15 and legal ball only",
+        "dependency_score_formula": "0.50 * death_ball_share + 0.30 * death_wicket_share + 0.20 * normalized_avg_pressure_index",
+        "minimum_death_balls_filter": 60,
+        "top_k_candidates": 3
+    },
+    "candidates": [
+        {
+            "rank": 1,
+            "bowling_team": "Mumbai Indians",
+            "bowler": "JJ Bumrah",
+            "structured_metrics": {
+                "bowler_death_balls": 277,
+                "team_death_balls": 1051,
+                "death_ball_share": 0.2636,
+                "bowler_death_wickets": 22,
+                "team_death_wickets": 86,
+                "death_wicket_share": 0.2558,
+                "bowler_death_runs": 320,
+                "team_death_runs": 1743,
+                "bowler_avg_pressure": 53.2858,
+                "dependency_score": 0.3151
+            },
+            "wikipedia_retrieval": {
+                "page_type": "player",
+                "preferred_page_title": "JJ Bumrah",
+                "queries": [
+                    "JJ Bumrah bowling style death overs IPL",
+                    "JJ Bumrah yorker death bowling development",
+                    "JJ Bumrah Indian Premier League bowling career"
+                ],
+                "top_k_chunks": 3
+            }
+        },
+        {
+            "rank": 2,
+            "bowling_team": "Punjab Kings",
+            "bowler": "Arshdeep Singh",
+            "structured_metrics": {
+                "bowler_death_balls": 280,
+                "team_death_balls": 1124,
+                "death_ball_share": 0.2491,
+                "bowler_death_wickets": 25,
+                "team_death_wickets": 92,
+                "death_wicket_share": 0.2717,
+                "bowler_death_runs": 486,
+                "team_death_runs": 2037,
+                "bowler_avg_pressure": 51.6478,
+                "dependency_score": 0.3094
+            },
+            "wikipedia_retrieval": {
+                "page_type": "player",
+                "preferred_page_title": "Arshdeep Singh",
+                "queries": [
+                    "Arshdeep Singh bowling style death overs IPL",
+                    "Arshdeep Singh yorker death bowling development",
+                    "Arshdeep Singh Indian Premier League bowling career"
+                ],
+                "top_k_chunks": 3
+            }
+        },
+        {
+            "rank": 3,
+            "bowling_team": "Royal Challengers Bengaluru",
+            "bowler": "B Kumar",
+            "structured_metrics": {
+                "bowler_death_balls": 252,
+                "team_death_balls": 1133,
+                "death_ball_share": 0.2224,
+                "bowler_death_wickets": 18,
+                "team_death_wickets": 85,
+                "death_wicket_share": 0.2118,
+                "bowler_death_runs": 403,
+                "team_death_runs": 1884,
+                "bowler_avg_pressure": 59.0226,
+                "dependency_score": 0.2928
+            },
+            "wikipedia_retrieval": {
+                "page_type": "player",
+                "preferred_page_title": "B Kumar",
+                "queries": [
+                    "B Kumar bowling style death overs IPL",
+                    "B Kumar yorker death bowling development",
+                    "B Kumar Indian Premier League bowling career"
+                ],
+                "top_k_chunks": 3
+            }
+        }
+    ]
+}

@@ -1,0 +1,590 @@
+{
+  "question_id": "q3",
+  "question": "Which batsman performs most differently when your pressure index is in the top 10% versus the bottom 10% of its distribution?",
+  "structured_source": "data\\processed\\deliveries_with_pressure_index.csv",
+  "method": {
+    "pressure_band_definition": {
+      "high_pressure": "pressure_index >= 90th percentile",
+      "low_pressure": "pressure_index <= 10th percentile",
+      "high_pressure_threshold": 66.75,
+      "low_pressure_threshold": 28.5
+    },
+    "performance_metrics": [
+      "strike_rate",
+      "runs_per_ball",
+      "boundary_percentage",
+      "dismissal_rate"
+    ],
+    "difference_score_definition": "difference_score = absolute difference between high-pressure strike rate and low-pressure strike rate.",
+    "minimum_sample_filter": {
+      "min_high_pressure_balls": 20,
+      "min_low_pressure_balls": 20
+    }
+  },
+  "top_batter": {
+    "batter": "HH Pandya",
+    "high_pressure": {
+      "balls": 48,
+      "runs": 53,
+      "dismissals": 7,
+      "strike_rate": 110.4167,
+      "runs_per_ball": 1.1042,
+      "boundary_percentage": 12.5,
+      "dismissal_rate": 0.1458,
+      "avg_pressure_index": 72.2839
+    },
+    "low_pressure": {
+      "balls": 33,
+      "runs": 68,
+      "dismissals": 3,
+      "strike_rate": 206.0606,
+      "runs_per_ball": 2.0606,
+      "boundary_percentage": 30.303,
+      "dismissal_rate": 0.0909,
+      "avg_pressure_index": 24.8962
+    },
+    "differences": {
+      "strike_rate_diff_high_minus_low": -95.6439,
+      "runs_per_ball_diff_high_minus_low": -0.9564,
+      "boundary_percentage_diff_high_minus_low": -17.803,
+      "dismissal_rate_diff_high_minus_low": 0.0549,
+      "absolute_strike_rate_difference": 95.6439,
+      "difference_score": 95.6439
+    },
+    "interpretation": "worse_under_high_pressure",
+    "context_deliveries": {
+      "highest_pressure_examples": [
+        {
+          "match_id": 1422123,
+          "season": 2024,
+          "innings": 2,
+          "over": 19,
+          "ball": 19.1,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Gujarat Titans",
+          "batter": "HH Pandya",
+          "bowler": "UT Yadav",
+          "runs_off_bat": 6,
+          "total_runs": 6,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 150,
+          "wickets_lost_before_ball": 7,
+          "required_run_rate": 19.0,
+          "pressure_index": 84.75
+        },
+        {
+          "match_id": 1422123,
+          "season": 2024,
+          "innings": 2,
+          "over": 19,
+          "ball": 19.2,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Gujarat Titans",
+          "batter": "HH Pandya",
+          "bowler": "UT Yadav",
+          "runs_off_bat": 4,
+          "total_runs": 4,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 156,
+          "wickets_lost_before_ball": 7,
+          "required_run_rate": 15.6,
+          "pressure_index": 84.75
+        },
+        {
+          "match_id": 1529287,
+          "season": 2026,
+          "innings": 1,
+          "over": 17,
+          "ball": 17.5,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Chennai Super Kings",
+          "batter": "HH Pandya",
+          "bowler": "A Kamboj",
+          "runs_off_bat": 1,
+          "total_runs": 1,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 140,
+          "wickets_lost_before_ball": 6,
+          "required_run_rate": 17.142857142857142,
+          "pressure_index": 81.75000000000001
+        },
+        {
+          "match_id": 1473446,
+          "season": 2025,
+          "innings": 2,
+          "over": 16,
+          "ball": 16.1,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Gujarat Titans",
+          "batter": "HH Pandya",
+          "bowler": "K Rabada",
+          "runs_off_bat": 1,
+          "total_runs": 1,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 120,
+          "wickets_lost_before_ball": 5,
+          "required_run_rate": 19.25,
+          "pressure_index": 77.5
+        },
+        {
+          "match_id": 1422123,
+          "season": 2024,
+          "innings": 2,
+          "over": 18,
+          "ball": 18.4,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Gujarat Titans",
+          "batter": "HH Pandya",
+          "bowler": "SH Johnson",
+          "runs_off_bat": 1,
+          "total_runs": 1,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 149,
+          "wickets_lost_before_ball": 6,
+          "required_run_rate": 13.333333333333334,
+          "pressure_index": 77.30555555555556
+        }
+      ],
+      "lowest_pressure_examples": [
+        {
+          "match_id": 1473487,
+          "season": 2025,
+          "innings": 1,
+          "over": 17,
+          "ball": 17.6,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Rajasthan Royals",
+          "batter": "HH Pandya",
+          "bowler": "Fazalhaq Farooqi",
+          "runs_off_bat": 4,
+          "total_runs": 4,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 192,
+          "wickets_lost_before_ball": 2,
+          "required_run_rate": 0.0,
+          "pressure_index": 21.0
+        },
+        {
+          "match_id": 1473487,
+          "season": 2025,
+          "innings": 1,
+          "over": 17,
+          "ball": 17.5,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Rajasthan Royals",
+          "batter": "HH Pandya",
+          "bowler": "Fazalhaq Farooqi",
+          "runs_off_bat": 4,
+          "total_runs": 4,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 188,
+          "wickets_lost_before_ball": 2,
+          "required_run_rate": 0.0,
+          "pressure_index": 21.0
+        },
+        {
+          "match_id": 1473487,
+          "season": 2025,
+          "innings": 1,
+          "over": 17,
+          "ball": 17.4,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Rajasthan Royals",
+          "batter": "HH Pandya",
+          "bowler": "Fazalhaq Farooqi",
+          "runs_off_bat": 2,
+          "total_runs": 2,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 186,
+          "wickets_lost_before_ball": 2,
+          "required_run_rate": 0.0,
+          "pressure_index": 21.0
+        },
+        {
+          "match_id": 1473487,
+          "season": 2025,
+          "innings": 1,
+          "over": 17,
+          "ball": 17.3,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Rajasthan Royals",
+          "batter": "HH Pandya",
+          "bowler": "Fazalhaq Farooqi",
+          "runs_off_bat": 6,
+          "total_runs": 6,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 180,
+          "wickets_lost_before_ball": 2,
+          "required_run_rate": 0.0,
+          "pressure_index": 21.0
+        },
+        {
+          "match_id": 1473487,
+          "season": 2025,
+          "innings": 1,
+          "over": 19,
+          "ball": 19.5,
+          "batting_team": "Mumbai Indians",
+          "bowling_team": "Rajasthan Royals",
+          "batter": "HH Pandya",
+          "bowler": "Akash Madhwal",
+          "runs_off_bat": 1,
+          "total_runs": 1,
+          "player_dismissed": null,
+          "wicket_type": null,
+          "current_score_before_ball": 210,
+          "wickets_lost_before_ball": 2,
+          "required_run_rate": 0.0,
+          "pressure_index": 22.25
+        }
+      ]
+    }
+  },
+  "top_candidate_batters": [
+    {
+      "batter": "HH Pandya",
+      "high_pressure": {
+        "balls": 48,
+        "runs": 53,
+        "dismissals": 7,
+        "strike_rate": 110.4167,
+        "runs_per_ball": 1.1042,
+        "boundary_percentage": 12.5,
+        "dismissal_rate": 0.1458,
+        "avg_pressure_index": 72.2839
+      },
+      "low_pressure": {
+        "balls": 33,
+        "runs": 68,
+        "dismissals": 3,
+        "strike_rate": 206.0606,
+        "runs_per_ball": 2.0606,
+        "boundary_percentage": 30.303,
+        "dismissal_rate": 0.0909,
+        "avg_pressure_index": 24.8962
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": -95.6439,
+        "runs_per_ball_diff_high_minus_low": -0.9564,
+        "boundary_percentage_diff_high_minus_low": -17.803,
+        "dismissal_rate_diff_high_minus_low": 0.0549,
+        "absolute_strike_rate_difference": 95.6439,
+        "difference_score": 95.6439
+      },
+      "interpretation": "worse_under_high_pressure"
+    },
+    {
+      "batter": "JC Buttler",
+      "high_pressure": {
+        "balls": 24,
+        "runs": 60,
+        "dismissals": 0,
+        "strike_rate": 250.0,
+        "runs_per_ball": 2.5,
+        "boundary_percentage": 41.6667,
+        "dismissal_rate": 0.0,
+        "avg_pressure_index": 74.7396
+      },
+      "low_pressure": {
+        "balls": 79,
+        "runs": 126,
+        "dismissals": 4,
+        "strike_rate": 159.4937,
+        "runs_per_ball": 1.5949,
+        "boundary_percentage": 22.7848,
+        "dismissal_rate": 0.0506,
+        "avg_pressure_index": 24.673
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": 90.5063,
+        "runs_per_ball_diff_high_minus_low": 0.9051,
+        "boundary_percentage_diff_high_minus_low": 18.8819,
+        "dismissal_rate_diff_high_minus_low": -0.0506,
+        "absolute_strike_rate_difference": 90.5063,
+        "difference_score": 90.5063
+      },
+      "interpretation": "better_under_high_pressure"
+    },
+    {
+      "batter": "RR Pant",
+      "high_pressure": {
+        "balls": 43,
+        "runs": 58,
+        "dismissals": 5,
+        "strike_rate": 134.8837,
+        "runs_per_ball": 1.3488,
+        "boundary_percentage": 16.2791,
+        "dismissal_rate": 0.1163,
+        "avg_pressure_index": 72.0472
+      },
+      "low_pressure": {
+        "balls": 90,
+        "runs": 192,
+        "dismissals": 3,
+        "strike_rate": 213.3333,
+        "runs_per_ball": 2.1333,
+        "boundary_percentage": 32.2222,
+        "dismissal_rate": 0.0333,
+        "avg_pressure_index": 24.2655
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": -78.4496,
+        "runs_per_ball_diff_high_minus_low": -0.7845,
+        "boundary_percentage_diff_high_minus_low": -15.9432,
+        "dismissal_rate_diff_high_minus_low": 0.0829,
+        "absolute_strike_rate_difference": 78.4496,
+        "difference_score": 78.4496
+      },
+      "interpretation": "worse_under_high_pressure"
+    },
+    {
+      "batter": "TH David",
+      "high_pressure": {
+        "balls": 146,
+        "runs": 263,
+        "dismissals": 7,
+        "strike_rate": 180.137,
+        "runs_per_ball": 1.8014,
+        "boundary_percentage": 24.6575,
+        "dismissal_rate": 0.0479,
+        "avg_pressure_index": 75.2518
+      },
+      "low_pressure": {
+        "balls": 49,
+        "runs": 124,
+        "dismissals": 3,
+        "strike_rate": 253.0612,
+        "runs_per_ball": 2.5306,
+        "boundary_percentage": 38.7755,
+        "dismissal_rate": 0.0612,
+        "avg_pressure_index": 25.6486
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": -72.9242,
+        "runs_per_ball_diff_high_minus_low": -0.7292,
+        "boundary_percentage_diff_high_minus_low": -14.118,
+        "dismissal_rate_diff_high_minus_low": -0.0133,
+        "absolute_strike_rate_difference": 72.9242,
+        "difference_score": 72.9242
+      },
+      "interpretation": "worse_under_high_pressure"
+    },
+    {
+      "batter": "VR Iyer",
+      "high_pressure": {
+        "balls": 26,
+        "runs": 27,
+        "dismissals": 3,
+        "strike_rate": 103.8462,
+        "runs_per_ball": 1.0385,
+        "boundary_percentage": 15.3846,
+        "dismissal_rate": 0.1154,
+        "avg_pressure_index": 80.558
+      },
+      "low_pressure": {
+        "balls": 102,
+        "runs": 173,
+        "dismissals": 2,
+        "strike_rate": 169.6078,
+        "runs_per_ball": 1.6961,
+        "boundary_percentage": 25.4902,
+        "dismissal_rate": 0.0196,
+        "avg_pressure_index": 24.131
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": -65.7617,
+        "runs_per_ball_diff_high_minus_low": -0.6576,
+        "boundary_percentage_diff_high_minus_low": -10.1056,
+        "dismissal_rate_diff_high_minus_low": 0.0958,
+        "absolute_strike_rate_difference": 65.7617,
+        "difference_score": 65.7617
+      },
+      "interpretation": "worse_under_high_pressure"
+    },
+    {
+      "batter": "MP Stoinis",
+      "high_pressure": {
+        "balls": 30,
+        "runs": 54,
+        "dismissals": 4,
+        "strike_rate": 180.0,
+        "runs_per_ball": 1.8,
+        "boundary_percentage": 30.0,
+        "dismissal_rate": 0.1333,
+        "avg_pressure_index": 72.3094
+      },
+      "low_pressure": {
+        "balls": 22,
+        "runs": 53,
+        "dismissals": 1,
+        "strike_rate": 240.9091,
+        "runs_per_ball": 2.4091,
+        "boundary_percentage": 40.9091,
+        "dismissal_rate": 0.0455,
+        "avg_pressure_index": 27.009
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": -60.9091,
+        "runs_per_ball_diff_high_minus_low": -0.6091,
+        "boundary_percentage_diff_high_minus_low": -10.9091,
+        "dismissal_rate_diff_high_minus_low": 0.0879,
+        "absolute_strike_rate_difference": 60.9091,
+        "difference_score": 60.9091
+      },
+      "interpretation": "worse_under_high_pressure"
+    },
+    {
+      "batter": "AD Russell",
+      "high_pressure": {
+        "balls": 22,
+        "runs": 33,
+        "dismissals": 3,
+        "strike_rate": 150.0,
+        "runs_per_ball": 1.5,
+        "boundary_percentage": 27.2727,
+        "dismissal_rate": 0.1364,
+        "avg_pressure_index": 74.8571
+      },
+      "low_pressure": {
+        "balls": 34,
+        "runs": 69,
+        "dismissals": 3,
+        "strike_rate": 202.9412,
+        "runs_per_ball": 2.0294,
+        "boundary_percentage": 35.2941,
+        "dismissal_rate": 0.0882,
+        "avg_pressure_index": 23.1536
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": -52.9412,
+        "runs_per_ball_diff_high_minus_low": -0.5294,
+        "boundary_percentage_diff_high_minus_low": -8.0214,
+        "dismissal_rate_diff_high_minus_low": 0.0481,
+        "absolute_strike_rate_difference": 52.9412,
+        "difference_score": 52.9412
+      },
+      "interpretation": "worse_under_high_pressure"
+    },
+    {
+      "batter": "DA Miller",
+      "high_pressure": {
+        "balls": 48,
+        "runs": 102,
+        "dismissals": 3,
+        "strike_rate": 212.5,
+        "runs_per_ball": 2.125,
+        "boundary_percentage": 31.25,
+        "dismissal_rate": 0.0625,
+        "avg_pressure_index": 71.9391
+      },
+      "low_pressure": {
+        "balls": 28,
+        "runs": 45,
+        "dismissals": 1,
+        "strike_rate": 160.7143,
+        "runs_per_ball": 1.6071,
+        "boundary_percentage": 14.2857,
+        "dismissal_rate": 0.0357,
+        "avg_pressure_index": 25.0435
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": 51.7857,
+        "runs_per_ball_diff_high_minus_low": 0.5179,
+        "boundary_percentage_diff_high_minus_low": 16.9643,
+        "dismissal_rate_diff_high_minus_low": 0.0268,
+        "absolute_strike_rate_difference": 51.7857,
+        "difference_score": 51.7857
+      },
+      "interpretation": "better_under_high_pressure"
+    },
+    {
+      "batter": "Washington Sundar",
+      "high_pressure": {
+        "balls": 35,
+        "runs": 60,
+        "dismissals": 3,
+        "strike_rate": 171.4286,
+        "runs_per_ball": 1.7143,
+        "boundary_percentage": 25.7143,
+        "dismissal_rate": 0.0857,
+        "avg_pressure_index": 72.1532
+      },
+      "low_pressure": {
+        "balls": 45,
+        "runs": 54,
+        "dismissals": 3,
+        "strike_rate": 120.0,
+        "runs_per_ball": 1.2,
+        "boundary_percentage": 6.6667,
+        "dismissal_rate": 0.0667,
+        "avg_pressure_index": 25.0751
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": 51.4286,
+        "runs_per_ball_diff_high_minus_low": 0.5143,
+        "boundary_percentage_diff_high_minus_low": 19.0476,
+        "dismissal_rate_diff_high_minus_low": 0.019,
+        "absolute_strike_rate_difference": 51.4286,
+        "difference_score": 51.4286
+      },
+      "interpretation": "better_under_high_pressure"
+    },
+    {
+      "batter": "R Parag",
+      "high_pressure": {
+        "balls": 31,
+        "runs": 65,
+        "dismissals": 2,
+        "strike_rate": 209.6774,
+        "runs_per_ball": 2.0968,
+        "boundary_percentage": 32.2581,
+        "dismissal_rate": 0.0645,
+        "avg_pressure_index": 73.5526
+      },
+      "low_pressure": {
+        "balls": 42,
+        "runs": 70,
+        "dismissals": 2,
+        "strike_rate": 166.6667,
+        "runs_per_ball": 1.6667,
+        "boundary_percentage": 23.8095,
+        "dismissal_rate": 0.0476,
+        "avg_pressure_index": 22.5939
+      },
+      "differences": {
+        "strike_rate_diff_high_minus_low": 43.0108,
+        "runs_per_ball_diff_high_minus_low": 0.4301,
+        "boundary_percentage_diff_high_minus_low": 8.4485,
+        "dismissal_rate_diff_high_minus_low": 0.0169,
+        "absolute_strike_rate_difference": 43.0108,
+        "difference_score": 43.0108
+      },
+      "interpretation": "better_under_high_pressure"
+    }
+  ],
+  "retrieval_hint": {
+    "target_source_type": "player",
+    "preferred_page_title": "HH Pandya",
+    "target_entities": [
+      "HH Pandya",
+      "JC Buttler",
+      "RR Pant"
+    ],
+    "reason": "Q3 is primarily answered from structured Cricsheet pressure-index data. Wikipedia retrieval, if used, should prioritize player pages only for background or batting-style context, not for the main statistical claim.",
+    "suggested_query_focus": [
+      "player batting style",
+      "IPL career",
+      "role in batting order",
+      "pressure batting context"
+    ]
+  }
+}

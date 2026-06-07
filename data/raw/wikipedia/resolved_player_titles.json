@@ -1,0 +1,17 @@
+{
+  "JJ Bumrah": {
+    "resolved_title": "Jasprit Bumrah",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+  },
+  "Arshdeep Singh": {
+    "resolved_title": "Arshdeep Singh",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+  },
+  "B Kumar": {
+    "resolved_title": "Bhuvneshwar Kumar",
+    "resolution_method": "exact_title",
+    "url": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+  }
+}

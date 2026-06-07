@@ -1,0 +1,33 @@
+{
+  "question_id": "q5",
+  "question": "Build a pressure-proof opening pair from your 3 seasons using your pressure index. Justify each selection with at least 2 data points per player - one from Cricsheet stats, one from their Wikipedia page.",
+  "target_entities": ["Shubman Gill", "JC Buttler"],
+  "note": "AFTER fix: retrieval is now correctly scoped to chunks fetched specifically for q5 (question_id == 'q5'), no longer pooled across all 5 questions' chunks. Compared to the pre-fix top-5 (which included a Q3-duplicate Buttler chunk and only one truly opener-specific passage), the corrected retrieval surfaced two additional Buttler chunks that are directly about him opening the batting in the IPL with concrete stats - exactly the kind of Wikipedia data point the question asks for.",
+  "labels": [
+    {
+      "chunk_id": "q5_pages_0_0",
+      "label": 1.0,
+      "reason": "Shubman Gill player-page chunk on his batting background/role - directly supports justifying his selection as part of the chosen opening pair."
+    },
+    {
+      "chunk_id": "q5_pages_1_72",
+      "label": 1.0,
+      "reason": "Jos Buttler 2020 IPL chunk: 'started the campaign opening the batting... scored 328 runs at an average of 33 with 2 half-centuries' - directly on-target: names him as an opener with concrete Wikipedia-sourced stats, exactly the kind of data point the question asks for."
+    },
+    {
+      "chunk_id": "q5_pages_1_77",
+      "label": 0.5,
+      "reason": "Jos Buttler chunk covering The Hundred / SA20 league moves and a bittersweet 2023 IPL season - entity-relevant (he's in the selected pair) but not about his role as an opener specifically, so only partially useful for the opening-pair justification."
+    },
+    {
+      "chunk_id": "q5_pages_1_67",
+      "label": 1.0,
+      "reason": "Jos Buttler 2018 IPL chunk: 'on being promoted to open the batting mid-tournament, his performances significantly improved... became only the second batsman in IPL history to achieve five scores of fifty or more in consecutive matches' - directly on-target: explicit opener narrative plus a standout Wikipedia-sourced statistic."
+    },
+    {
+      "chunk_id": "q5_pages_2_50",
+      "label": 0.0,
+      "reason": "Virat Kohli batting-technique chunk - Kohli is NOT part of the selected opening pair (Gill/Buttler), so this is an off-target entity contributing nothing to justifying the chosen pair."
+    }
+  ]
+}

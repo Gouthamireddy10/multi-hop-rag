@@ -1,0 +1,20 @@
+{
+  "JJ Bumrah": {
+    "source_type": "player",
+    "resolved_title": "Jasprit Bumrah",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+  },
+  "Mumbai Indians": {
+    "source_type": "team",
+    "resolved_title": "Mumbai Indians",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Mumbai_Indians"
+  },
+  "Arshdeep Singh": {
+    "source_type": "player",
+    "resolved_title": "Arshdeep Singh",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+  }
+}

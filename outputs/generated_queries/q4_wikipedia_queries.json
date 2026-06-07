@@ -1,0 +1,31 @@
+{
+  "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+  "detected_entities": {
+    "players": [],
+    "teams": [],
+    "years": [],
+    "matches": [],
+    "venues": []
+  },
+  "generated_queries": [
+    {
+      "query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+      "target_source_type": "season",
+      "target_entity": "2024 Indian Premier League",
+      "reason": "Find match context in season article"
+    },
+    {
+      "query": "R Tewatia performance in 2024 Indian Premier League",
+      "target_source_type": "player",
+      "target_entity": "R Tewatia",
+      "reason": "Identify player's season performance"
+    },
+    {
+      "query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+      "target_source_type": "season",
+      "target_entity": "2024 Indian Premier League",
+      "reason": "Retrieve specific match details from season article"
+    }
+  ],
+  "model": "llama-3.3-70b-versatile"
+}

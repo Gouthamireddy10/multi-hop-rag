@@ -1,0 +1,251 @@
+{
+  "question_id": "q3",
+  "generated_queries_file": "outputs\\generated_queries\\q3_wikipedia_queries.json",
+  "retrieval_method": {
+    "n_results_per_query": 5,
+    "deduplication": "chunk_id",
+    "candidate_scoring": "vector_similarity + 0.08 * keyword_score + entity_bonus",
+    "final_selection": "MMR (Maximal Marginal Relevance), lambda=0.6 - balances candidate relevance against embedding-similarity redundancy with chunks already selected, to avoid filling top-k with near-duplicate passages from the same source page",
+    "final_top_k": 5,
+    "fallback_strategy": [
+      "question_id + source_type",
+      "question_id only",
+      "no filter"
+    ]
+  },
+  "final_chunks": [
+    {
+      "chunk_id": "q3_pages_0_0",
+      "text": "Hardik Himanshu Pandya (born 11 October 1993) is an Indian international cricketer who plays for the Indian cricket team. He is an all-rounder who is a right-handed middle order batsman and fast-medium bowler. He is considered one of the best all-rounders in the world in white-ball cricket. Pandya is the first fast-bowling all-rounder in T20Is to complete 1,000 runs and 100 wickets. He captains Mumbai Indians in the Indian Premier League and occasionally plays for Baroda in domestic cricket. He has captained the Indian team in white-ball cricket and was the vice captain of the team that won the 2024 T20 World Cup.",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Hardik_Pandya",
+        "generated_query": "Hardik Pandya batting style",
+        "resolved_title": "Hardik Pandya",
+        "source_type": "player",
+        "chunk_index": 0,
+        "source_file": "q3_pages.json",
+        "target_entity": "HH Pandya",
+        "wikipedia_title": "Hardik Pandya",
+        "reason": "Understand Pandya's overall batting approach",
+        "resolution_method": "manual_alias",
+        "question_id": "q3"
+      },
+      "triggered_by_query": "Hardik Pandya batting style",
+      "target_source_type": "player",
+      "target_entity": "HH Pandya",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q3"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.25634145736694336,
+      "vector_similarity": 0.7436585426330566,
+      "keyword_score": 4,
+      "matched_keywords": [
+        "batsman",
+        "runs",
+        "indian premier league",
+        "right-handed"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.2136585426330566,
+      "mmr_score": 0.6,
+      "max_similarity_to_selected": 0.0
+    },
+    {
+      "chunk_id": "q3_pages_1_77",
+      "text": "The Hundred\nIn April 2022, Buttler was retained by the Manchester Originals for the 2022 season of The Hundred.\n\n2022 SA20 League\nIn August 2022, Jos Buttler was drafted by Paarl Royals, a franchise owned by Royals Sports Group for US$500,000 in the inaugural season of the SA20 league. He is the highest-paid drafted player in the league along with Liam Livingstone.\n\n2023 Indian Premier League\nButtler was again retained by the Rajasthan Royals for the 2023 season. Buttler had a bittersweet season. He scored 392 runs in 14 game with half centuries. He also scored five ducks in the season, making him the player to be dismissed with most ducks in an IPL season.",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Jos_Buttler",
+        "source_type": "player",
+        "reason": "Examine Buttler's performance in high-pressure IPL matches",
+        "wikipedia_title": "Jos Buttler",
+        "resolved_title": "Jos Buttler",
+        "question_id": "q3",
+        "target_entity": "JC Buttler",
+        "source_file": "q3_pages.json",
+        "resolution_method": "manual_alias",
+        "generated_query": "Jos Buttler IPL career",
+        "chunk_index": 77
+      },
+      "triggered_by_query": "Jos Buttler IPL career",
+      "target_source_type": "player",
+      "target_entity": "JC Buttler",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q3"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.3208097219467163,
+      "vector_similarity": 0.6791902780532837,
+      "keyword_score": 4,
+      "matched_keywords": [
+        "runs",
+        "indian premier league",
+        "ipl",
+        "franchise"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.1491902780532837,
+      "mmr_score": 0.3306,
+      "max_similarity_to_selected": 0.4618
+    },
+    {
+      "chunk_id": "q3_pages_1_72",
+      "text": "2020 Indian Premier League\nFollowing the rescheduling of the 2020 IPL to the autumn due to the COVID-19 pandemic, Buttler was retained by the Rajasthan Royals. He started the campaign opening the batting before moving to the middle order to aid the \"balance of the team\". He scored 328 runs at an average of 33 with 2 half-centuries, including a match-winning 70* against Chennai Super Kings in Sheikh Zayed Stadium.",
+      "metadata": {
+        "target_entity": "JC Buttler",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Jos_Buttler",
+        "source_type": "player",
+        "chunk_index": 72,
+        "question_id": "q3",
+        "reason": "Examine Buttler's performance in high-pressure IPL matches",
+        "resolution_method": "manual_alias",
+        "generated_query": "Jos Buttler IPL career",
+        "wikipedia_title": "Jos Buttler",
+        "source_file": "q3_pages.json",
+        "resolved_title": "Jos Buttler"
+      },
+      "triggered_by_query": "Jos Buttler IPL career",
+      "target_source_type": "player",
+      "target_entity": "JC Buttler",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q3"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.4186355471611023,
+      "vector_similarity": 0.5813644528388977,
+      "keyword_score": 5,
+      "matched_keywords": [
+        "opening",
+        "batting",
+        "runs",
+        "indian premier league",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.1313644528388977,
+      "mmr_score": 0.1942,
+      "max_similarity_to_selected": 0.7444
+    },
+    {
+      "chunk_id": "q3_pages_2_13",
+      "text": "Form slump (2019–20)\nThe 2019–20 home season was billed as an important season for Pant with MS Dhoni announcing a hiatus from international cricket. India went into the season in search of a new wicket-keeping mainstay with Pant as one of the front-runners. However, ordinary performances from the left-hander and the emergence of KL Rahul as a wicket-keeping option meant that Pant slipped down the pecking order.\nA dismal show in the 2020 IPL season didn't help either. Pant, who had scored a cumulative 1172 runs with a strike rate of 168 in the last two seasons, only managed to amass 343 runs with a strike rate of 113. His only fifty came in the finals in a losing cause.",
+      "metadata": {
+        "generated_query": "Rishabh Pant role in batting order",
+        "source_type": "player",
+        "wikipedia_title": "Rishabh Pant",
+        "source_file": "q3_pages.json",
+        "question_id": "q3",
+        "target_entity": "RR Pant",
+        "resolution_method": "manual_alias",
+        "resolved_title": "Rishabh Pant",
+        "reason": "Determine Pant's typical position and pressure situations",
+        "chunk_index": 13,
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+      },
+      "triggered_by_query": "Rishabh Pant role in batting order",
+      "target_source_type": "player",
+      "target_entity": "RR Pant",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q3"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.36813539266586304,
+      "vector_similarity": 0.631864607334137,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "runs",
+        "strike rate",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0218646073341369,
+      "mmr_score": 0.1135,
+      "max_similarity_to_selected": 0.5866
+    },
+    {
+      "chunk_id": "q3_pages_2_0",
+      "text": "Rishabh Rajendra Pant (Hindi: [ɾɪˈʂʌbʰ ɾaː'dʒeːd̪ɾə pʌnt̪]; born 4 October 1997) is an Indian international cricketer who plays for the Indian national team as a wicket-keeper batter. He plays for the Lucknow Super Giants in the Indian Premier League and Delhi in domestic cricket.\nPant became the most expensive player in the history of the Indian Premier League when he was bought for ₹27.00 crore (US$2.8 million) by the Lucknow Super Giants in the 2025 league auction. He was a member of the Indian team that won the 2024 T20 World Cup and 2025 Champions Trophy. He was the vice-captain of the India U19 team that was runner-up at the 2016 U19 Cricket World Cup.",
+      "metadata": {
+        "chunk_index": 0,
+        "wikipedia_title": "Rishabh Pant",
+        "generated_query": "Rishabh Pant role in batting order",
+        "source_file": "q3_pages.json",
+        "resolution_method": "manual_alias",
+        "source_type": "player",
+        "target_entity": "RR Pant",
+        "question_id": "q3",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Rishabh_Pant",
+        "reason": "Determine Pant's typical position and pressure situations",
+        "resolved_title": "Rishabh Pant"
+      },
+      "triggered_by_query": "Rishabh Pant role in batting order",
+      "target_source_type": "player",
+      "target_entity": "RR Pant",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q3"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.291104793548584,
+      "vector_similarity": 0.708895206451416,
+      "keyword_score": 2,
+      "matched_keywords": [
+        "batter",
+        "indian premier league"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.018895206451416,
+      "mmr_score": 0.0909,
+      "max_similarity_to_selected": 0.6332
+    }
+  ]
+}

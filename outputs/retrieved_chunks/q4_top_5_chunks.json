@@ -1,0 +1,249 @@
+{
+  "question_id": "q4",
+  "generated_queries_file": "outputs\\generated_queries\\q4_wikipedia_queries.json",
+  "retrieval_method": {
+    "n_results_per_query": 5,
+    "deduplication": "chunk_id",
+    "candidate_scoring": "vector_similarity + 0.08 * keyword_score + entity_bonus",
+    "final_selection": "MMR (Maximal Marginal Relevance), lambda=0.6 - balances candidate relevance against embedding-similarity redundancy with chunks already selected, to avoid filling top-k with near-duplicate passages from the same source page",
+    "final_top_k": 5,
+    "fallback_strategy": [
+      "question_id + source_type",
+      "question_id only",
+      "no filter"
+    ]
+  },
+  "final_chunks": [
+    {
+      "chunk_id": "q4_pages_0_0",
+      "text": "The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions.\nIn the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.\n\nBackground\nThe Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India. It is held annually since the first edition in 2008. Chennai Super Kings were the defending champions, having won their fifth title in the previous season after beating Gujarat Titans in the final.",
+      "metadata": {
+        "resolved_title": "2024 Indian Premier League",
+        "reason": "Find match context in season article",
+        "question_id": "q4",
+        "source_type": "season",
+        "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+        "chunk_index": 0,
+        "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+        "source_file": "q4_pages.json",
+        "resolution_method": "exact_title",
+        "target_entity": "2024 Indian Premier League",
+        "wikipedia_title": "2024 Indian Premier League"
+      },
+      "triggered_by_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+      "target_source_type": "season",
+      "target_entity": "2024 Indian Premier League",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q4"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "season"
+            }
+          }
+        ]
+      },
+      "distance": 0.36121588945388794,
+      "vector_similarity": 0.6387841105461121,
+      "keyword_score": 4,
+      "matched_keywords": [
+        "opening",
+        "indian premier league",
+        "ipl",
+        "franchise"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.108784110546112,
+      "mmr_score": 0.6,
+      "max_similarity_to_selected": 0.0
+    },
+    {
+      "chunk_id": "q4_pages_1_0",
+      "text": "Rahul Tewatia (born 20 May 1993) is an Indian cricketer who plays for Haryana in the domestic cricket and Gujarat Titans in Indian Premier League (IPL). He is an all-rounder who bats left handed and bowls right-arm leg spin. He received his maiden international call up to India's squad for their home T20I series against England in 2021.\n\nDomestic career\nTewatia made his debut for Haryana during the 2013–14 Ranji Trophy on 6 December 2013 against Karnataka at the Bansi Lal Cricket Stadium. He managed 17 runs total in his two appearances at bat. He made his List A debut for Haryana in the 2016–17 Vijay Hazare Trophy on 25 February 2017.",
+      "metadata": {
+        "generated_query": "R Tewatia performance in 2024 Indian Premier League",
+        "chunk_index": 0,
+        "target_entity": "R Tewatia",
+        "source_file": "q4_pages.json",
+        "reason": "Identify player's season performance",
+        "question_id": "q4",
+        "wikipedia_title": "Rahul Tewatia",
+        "resolution_method": "manual_alias",
+        "source_type": "player",
+        "resolved_title": "Rahul Tewatia",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Rahul_Tewatia"
+      },
+      "triggered_by_query": "R Tewatia performance in 2024 Indian Premier League",
+      "target_source_type": "player",
+      "target_entity": "R Tewatia",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q4"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.3362945318222046,
+      "vector_similarity": 0.6637054681777954,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "runs",
+        "indian premier league",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0537054681777953,
+      "mmr_score": 0.3132,
+      "max_similarity_to_selected": 0.4975
+    },
+    {
+      "chunk_id": "q4_pages_1_2",
+      "text": "Meanwhile, Tewatia came into the limelight when playing for the Rajasthan Royals in 2020. On 27 September 2020, he equalled Chris Gayle's record for hitting the most sixes in an over of an IPL match, when he hit 5 sixes off Sheldon Cottrell in the 18th over of the match against Kings XI Punjab. He scored 53 runs in 31 balls, helping his team to chase the target of 224 runs, which became the highest runs ever chased in the Indian Premier League till then.\nIn February 2022, he was bought by the Gujarat Titans in the auction for the 2022 Indian Premier League tournament. On April 8, 2022, during a match against the Punjab Kings, he hit consecutive sixes on the final two balls of the match, leading the Gujarat Titans to their third victory.",
+      "metadata": {
+        "chunk_index": 2,
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Rahul_Tewatia",
+        "source_type": "player",
+        "question_id": "q4",
+        "generated_query": "R Tewatia performance in 2024 Indian Premier League",
+        "reason": "Identify player's season performance",
+        "resolved_title": "Rahul Tewatia",
+        "source_file": "q4_pages.json",
+        "wikipedia_title": "Rahul Tewatia",
+        "target_entity": "R Tewatia",
+        "resolution_method": "manual_alias"
+      },
+      "triggered_by_query": "R Tewatia performance in 2024 Indian Premier League",
+      "target_source_type": "player",
+      "target_entity": "R Tewatia",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q4"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.3491783142089844,
+      "vector_similarity": 0.6508216857910156,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "runs",
+        "indian premier league",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0408216857910155,
+      "mmr_score": 0.2342,
+      "max_similarity_to_selected": 0.6438
+    },
+    {
+      "chunk_id": "q4_pages_2_0",
+      "text": "The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions.\nIn the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.\n\nBackground\nThe Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India. It is held annually since the first edition in 2008. Chennai Super Kings were the defending champions, having won their fifth title in the previous season after beating Gujarat Titans in the final.",
+      "metadata": {
+        "resolution_method": "exact_title",
+        "source_type": "season",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+        "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+        "question_id": "q4",
+        "chunk_index": 0,
+        "reason": "Retrieve specific match details from season article",
+        "resolved_title": "2024 Indian Premier League",
+        "source_file": "q4_pages.json",
+        "target_entity": "2024 Indian Premier League",
+        "wikipedia_title": "2024 Indian Premier League"
+      },
+      "triggered_by_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+      "target_source_type": "season",
+      "target_entity": "2024 Indian Premier League",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q4"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "season"
+            }
+          }
+        ]
+      },
+      "distance": 0.36121588945388794,
+      "vector_similarity": 0.6387841105461121,
+      "keyword_score": 4,
+      "matched_keywords": [
+        "opening",
+        "indian premier league",
+        "ipl",
+        "franchise"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.108784110546112,
+      "mmr_score": 0.2,
+      "max_similarity_to_selected": 1.0
+    },
+    {
+      "chunk_id": "q4_pages_0_6",
+      "text": "A part of the schedule of the season's fixtures was announced on 22 February 2024 which included the schedule for the first 17 days, consisting of 21 matches. The opening match of the tournament was to be played on 22 March at the M. A. Chidambaram Stadium in Chennai between defending champions Chennai Super Kings and the Royal Challengers Bengaluru. The remaining fixtures were announced on 25 March with the last group match to be played between Rajasthan Royals and Kolkata Knight Riders on 19 May at ACA Stadium, Guwahati. It was announced that both Qualifier 1 and Eliminator would be played at the Narendra Modi Stadium, Ahmedabad from 21 to 22 May, and that Qualifier 2 and final would be played in Chennai, with the venue hosting its third IPL final after 2011 and 2012.",
+      "metadata": {
+        "reason": "Find match context in season article",
+        "question_id": "q4",
+        "chunk_index": 6,
+        "source_type": "season",
+        "target_entity": "2024 Indian Premier League",
+        "wikipedia_title": "2024 Indian Premier League",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+        "resolved_title": "2024 Indian Premier League",
+        "source_file": "q4_pages.json",
+        "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+        "resolution_method": "exact_title"
+      },
+      "triggered_by_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+      "target_source_type": "season",
+      "target_entity": "2024 Indian Premier League",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q4"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "season"
+            }
+          }
+        ]
+      },
+      "distance": 0.3487226366996765,
+      "vector_similarity": 0.6512773633003235,
+      "keyword_score": 2,
+      "matched_keywords": [
+        "opening",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.9612773633003235,
+      "mmr_score": 0.1161,
+      "max_similarity_to_selected": 0.6222
+    }
+  ]
+}

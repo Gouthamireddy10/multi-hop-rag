@@ -1,0 +1,14 @@
+{
+  "2024 Indian Premier League": {
+    "source_type": "season",
+    "resolved_title": "2024 Indian Premier League",
+    "resolution_method": "exact_title",
+    "url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League"
+  },
+  "R Tewatia": {
+    "source_type": "player",
+    "resolved_title": "Rahul Tewatia",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Rahul_Tewatia"
+  }
+}

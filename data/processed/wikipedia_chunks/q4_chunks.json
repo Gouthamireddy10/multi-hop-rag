@@ -1,0 +1,938 @@
+[
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_0",
+    "chunk_index": 0,
+    "text": "The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions.\nIn the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.\n\nBackground\nThe Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India. It is held annually since the first edition in 2008. Chennai Super Kings were the defending champions, having won their fifth title in the previous season after beating Gujarat Titans in the final."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_1",
+    "chunk_index": 1,
+    "text": "Format"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_2",
+    "chunk_index": 2,
+    "text": "The format returned to the same as 2022, unlike 2023, with the group order being re-shuffled. Each team played twice against the teams in their group and the team in the same row in the other group, and once against the remaining four teams in the other group. After the group stage, the top four teams based on aggregate points qualified for the playoffs. In this stage, the top two teams competed with each other (in a match titled \"Qualifier 1\"), as did the remaining two teams (in a match titled \"Eliminator\"). While the winner of Qualifier 1 directly qualified for the final match, the losing team had another chance to qualify for the final match by competing against the winning team of the Eliminator match (in a match titled \"Qualifier 2\")"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_3",
+    "chunk_index": 3,
+    "text": ". The winner of this subsequent Qualifier 2 match advanced to the final match."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_4",
+    "chunk_index": 4,
+    "text": "Rule changes\nBowlers could now bowl two bouncers per over, as trialled in India's domestic T20 tournament, the 2023–24 Syed Mushtaq Ali Trophy."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_5",
+    "chunk_index": 5,
+    "text": "Schedule\nThere was a possibility of the tournament being held abroad due to a possibility of inadequate security, as a result of a clash with Lok Sabha Election 2024. On 14 February 2024, the chairman of the Indian Premier League announced that the tournament would take place in India and that the schedule would be finalized after a discussion with the Indian government and other agencies, with the allocation of matches to states to depend on the election schedule to be released by the Election Commission of India. On 21 February, it was announced that the schedule would be announced in two halves as the dates of the elections has not been confirmed till then."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_6",
+    "chunk_index": 6,
+    "text": "A part of the schedule of the season's fixtures was announced on 22 February 2024 which included the schedule for the first 17 days, consisting of 21 matches. The opening match of the tournament was to be played on 22 March at the M. A. Chidambaram Stadium in Chennai between defending champions Chennai Super Kings and the Royal Challengers Bengaluru. The remaining fixtures were announced on 25 March with the last group match to be played between Rajasthan Royals and Kolkata Knight Riders on 19 May at ACA Stadium, Guwahati. It was announced that both Qualifier 1 and Eliminator would be played at the Narendra Modi Stadium, Ahmedabad from 21 to 22 May, and that Qualifier 2 and final would be played in Chennai, with the venue hosting its third IPL final after 2011 and 2012."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_7",
+    "chunk_index": 7,
+    "text": "Marketing\nThe Tata Group renewed their contract as the title sponsors of the Indian Premier League for a tenure of 5 years (2024–28) for ₹2,500 crore (US$260 million) — the highest-ever sponsorship amount in the history of the league. The TATA Group previously held the title sponsorship rights for the IPL in 2022 and 2023. The advertising campaign for the 2024 IPL consisted of 18 sponsors and 250 advertisers including most notably — Dream11, Tata Motors, HDFC Bank, SBI, Thums Up, Pepsi, Parle Products, Google Pixel, Haier, and Vodafone."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_8",
+    "chunk_index": 8,
+    "text": "Broadcasting\nThe media rights for 2023 to 2027 seasons were acquired by Viacom18 and Star Sports for ₹48,390 crore (US$5.0 billion), giving a valuation of ₹104 crore (US$11 million) for each IPL match. Star Sports broadcast the season on TV, while Viacom18 streamed it through JioCinema. Star Sports reported a 16.8 crore viewership on the opening day, highest-ever for the first day of any season. The 2024 IPL season had a total viewership of 546 million in Star Sports and 620 million in JioCinema, registering a 18% increase from the previous edition.\n\nTeams\nThe same 10 teams from the previous season returned, with few changes to the team personnel."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_9",
+    "chunk_index": 9,
+    "text": "Personnel changes"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_10",
+    "chunk_index": 10,
+    "text": "The ten franchises retained 173 players for the 2024 IPL season, and seven players were traded across teams before the auction. On 11 December 2023, the IPL governing council released a list of 333 players, including 214 Indian and 119 foreign players who were available for the auction. The auction was held outside India for the first time, at the Coca-Cola Arena, Dubai, United Arab Emirates on 19 December 2023. 72 players were sold at the auction for a spend of ₹230 crore (US$24 million) including 30 overseas players"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_11",
+    "chunk_index": 11,
+    "text": ". 72 players were sold at the auction for a spend of ₹230 crore (US$24 million) including 30 overseas players. Mitchell Starc became the most expensive player in the history of IPL when he was bought by Kolkata Knight Riders for ₹24.75 crore (US$2.6 million), surpassing ₹20.50 crore (US$2.1 million) paid by Sunrisers Hyderabad for Pat Cummins earlier in the same auction, and ₹18.50 crore (US$1.9 million) paid by Punjab Kings for Sam Curran in the 2023 auction."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_12",
+    "chunk_index": 12,
+    "text": "Venues\nThe league stage was played at 13 stadiums across India. The opening match was played at M.A. Chidambaram Stadium, Chennai. Delhi Capitals played their first two home games at the ACA-VDCA Cricket Stadium due to the Arun Jaitley Stadium in Delhi being unavailable immediately after hosting the 2024 Women's Premier League. The ACA Cricket Stadium and the HPCA Cricket Stadium hosted two home matches each for Rajasthan Royals and Punjab Kings respectively. The first two matches of the playoffs were played in Ahmedabad with Chennai hosting the final leg of the playoffs including the final."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_13",
+    "chunk_index": 13,
+    "text": "Opening ceremony\nIn January 2024, the BCCI invited bids for staging the opening ceremony. The following month, Kasi Viswanathan, the CEO of Chennai Super Kings stated that the opening ceremony would be held in Chennai by virtue of being the home of the defending champions. The opening ceremony took place on 22 March at the M. A. Chidambaram Stadium in Chennai and was followed by the opening match between Chennai Super Kings and Royal Challengers Bengaluru."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_14",
+    "chunk_index": 14,
+    "text": "Actors Tiger Shroff and Akshay Kumar promoted and performed for a song sequence from their film Bade Miyan Chote Miyan. Singer Sonu Nigam delivered a rendition of \"Vande Mataram\", followed by A. R. Rahman and Mohit Chauhan's joint-performance of \"Maa Tujhe Salaam\", and solo performances of \"Jai Ho\" and \"Masakali\" respectively. Singer Neeti Mohan also performed at the event."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary",
+    "reason": "Find match context in season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_0_15",
+    "chunk_index": 15,
+    "text": "League stage\nPoints table\nMatch summary\nFixtures\nPlayoffs\nThe playoffs were held from 21 to 26 May 2024. Qualifier 1 and Eliminator were played at the Narendra Modi Stadium in Ahmedabad. Qualifier 2 and the final were played at the M. A. Chidambaram Stadium in Chennai.\n\nBracket\nQualifier 1\nEliminator\nQualifier 2\nFinal\nStatistics and awards\nMost runs\nSource: ESPNcricinfo\n\nMost wickets\nSource: ESPNcricinfo\n\nMost Valuable Player\nSunil Narine won this season's Most Valuable Player award and became the first cricketer to win this award three times.\n\nSource: IPLT20\n\nEnd of season awards\nSource: SportStar\n\nReferences\nExternal links\nOfficial website\nTournament home at ESPNcricinfo"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "R Tewatia performance in 2024 Indian Premier League",
+    "reason": "Identify player's season performance",
+    "source_type": "player",
+    "target_entity": "R Tewatia",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "Rahul Tewatia",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rahul_Tewatia",
+    "page_resolution": {
+      "resolved_title": "Rahul Tewatia",
+      "resolution_method": "manual_alias",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_1_0",
+    "chunk_index": 0,
+    "text": "Rahul Tewatia (born 20 May 1993) is an Indian cricketer who plays for Haryana in the domestic cricket and Gujarat Titans in Indian Premier League (IPL). He is an all-rounder who bats left handed and bowls right-arm leg spin. He received his maiden international call up to India's squad for their home T20I series against England in 2021.\n\nDomestic career\nTewatia made his debut for Haryana during the 2013–14 Ranji Trophy on 6 December 2013 against Karnataka at the Bansi Lal Cricket Stadium. He managed 17 runs total in his two appearances at bat. He made his List A debut for Haryana in the 2016–17 Vijay Hazare Trophy on 25 February 2017."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "R Tewatia performance in 2024 Indian Premier League",
+    "reason": "Identify player's season performance",
+    "source_type": "player",
+    "target_entity": "R Tewatia",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "Rahul Tewatia",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rahul_Tewatia",
+    "page_resolution": {
+      "resolved_title": "Rahul Tewatia",
+      "resolution_method": "manual_alias",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_1_1",
+    "chunk_index": 1,
+    "text": "Indian Premier League\nRahul Tewatia made his IPL debut for Rajasthan Royals in 2014. Before the 2014 Indian Premier League, the Rajasthan Royals bought Tewatia. He also made his T20 debut representing Rajasthan Royals in the 2014 IPL. In February 2017, he was bought by the Kings XI Punjab team for the 2017 Indian Premier League. In January 2018, he was bought by the Delhi Daredevils now Delhi Capitals in the 2018 IPL auction. During the 2019 Indian Premier League, he also set the joint record for taking the most catches (4) by a non-wicket keeper in an IPL innings. In November 2019, before the 2020 Indian Premier League, he was traded to the Rajasthan Royals."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "R Tewatia performance in 2024 Indian Premier League",
+    "reason": "Identify player's season performance",
+    "source_type": "player",
+    "target_entity": "R Tewatia",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "Rahul Tewatia",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rahul_Tewatia",
+    "page_resolution": {
+      "resolved_title": "Rahul Tewatia",
+      "resolution_method": "manual_alias",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_1_2",
+    "chunk_index": 2,
+    "text": "Meanwhile, Tewatia came into the limelight when playing for the Rajasthan Royals in 2020. On 27 September 2020, he equalled Chris Gayle's record for hitting the most sixes in an over of an IPL match, when he hit 5 sixes off Sheldon Cottrell in the 18th over of the match against Kings XI Punjab. He scored 53 runs in 31 balls, helping his team to chase the target of 224 runs, which became the highest runs ever chased in the Indian Premier League till then.\nIn February 2022, he was bought by the Gujarat Titans in the auction for the 2022 Indian Premier League tournament. On April 8, 2022, during a match against the Punjab Kings, he hit consecutive sixes on the final two balls of the match, leading the Gujarat Titans to their third victory."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "R Tewatia performance in 2024 Indian Premier League",
+    "reason": "Identify player's season performance",
+    "source_type": "player",
+    "target_entity": "R Tewatia",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "Rahul Tewatia",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rahul_Tewatia",
+    "page_resolution": {
+      "resolved_title": "Rahul Tewatia",
+      "resolution_method": "manual_alias",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_1_3",
+    "chunk_index": 3,
+    "text": "International career\nIn February 2021, he was named in India's Twenty20 International (T20I) squad for their series against England.\n\nReferences\nExternal links\nRahul Tewatia at ESPNcricinfo"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_0",
+    "chunk_index": 0,
+    "text": "The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions.\nIn the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.\n\nBackground\nThe Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India. It is held annually since the first edition in 2008. Chennai Super Kings were the defending champions, having won their fifth title in the previous season after beating Gujarat Titans in the final."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_1",
+    "chunk_index": 1,
+    "text": "Format"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_2",
+    "chunk_index": 2,
+    "text": "The format returned to the same as 2022, unlike 2023, with the group order being re-shuffled. Each team played twice against the teams in their group and the team in the same row in the other group, and once against the remaining four teams in the other group. After the group stage, the top four teams based on aggregate points qualified for the playoffs. In this stage, the top two teams competed with each other (in a match titled \"Qualifier 1\"), as did the remaining two teams (in a match titled \"Eliminator\"). While the winner of Qualifier 1 directly qualified for the final match, the losing team had another chance to qualify for the final match by competing against the winning team of the Eliminator match (in a match titled \"Qualifier 2\")"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_3",
+    "chunk_index": 3,
+    "text": ". The winner of this subsequent Qualifier 2 match advanced to the final match."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_4",
+    "chunk_index": 4,
+    "text": "Rule changes\nBowlers could now bowl two bouncers per over, as trialled in India's domestic T20 tournament, the 2023–24 Syed Mushtaq Ali Trophy."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_5",
+    "chunk_index": 5,
+    "text": "Schedule\nThere was a possibility of the tournament being held abroad due to a possibility of inadequate security, as a result of a clash with Lok Sabha Election 2024. On 14 February 2024, the chairman of the Indian Premier League announced that the tournament would take place in India and that the schedule would be finalized after a discussion with the Indian government and other agencies, with the allocation of matches to states to depend on the election schedule to be released by the Election Commission of India. On 21 February, it was announced that the schedule would be announced in two halves as the dates of the elections has not been confirmed till then."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_6",
+    "chunk_index": 6,
+    "text": "A part of the schedule of the season's fixtures was announced on 22 February 2024 which included the schedule for the first 17 days, consisting of 21 matches. The opening match of the tournament was to be played on 22 March at the M. A. Chidambaram Stadium in Chennai between defending champions Chennai Super Kings and the Royal Challengers Bengaluru. The remaining fixtures were announced on 25 March with the last group match to be played between Rajasthan Royals and Kolkata Knight Riders on 19 May at ACA Stadium, Guwahati. It was announced that both Qualifier 1 and Eliminator would be played at the Narendra Modi Stadium, Ahmedabad from 21 to 22 May, and that Qualifier 2 and final would be played in Chennai, with the venue hosting its third IPL final after 2011 and 2012."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_7",
+    "chunk_index": 7,
+    "text": "Marketing\nThe Tata Group renewed their contract as the title sponsors of the Indian Premier League for a tenure of 5 years (2024–28) for ₹2,500 crore (US$260 million) — the highest-ever sponsorship amount in the history of the league. The TATA Group previously held the title sponsorship rights for the IPL in 2022 and 2023. The advertising campaign for the 2024 IPL consisted of 18 sponsors and 250 advertisers including most notably — Dream11, Tata Motors, HDFC Bank, SBI, Thums Up, Pepsi, Parle Products, Google Pixel, Haier, and Vodafone."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_8",
+    "chunk_index": 8,
+    "text": "Broadcasting\nThe media rights for 2023 to 2027 seasons were acquired by Viacom18 and Star Sports for ₹48,390 crore (US$5.0 billion), giving a valuation of ₹104 crore (US$11 million) for each IPL match. Star Sports broadcast the season on TV, while Viacom18 streamed it through JioCinema. Star Sports reported a 16.8 crore viewership on the opening day, highest-ever for the first day of any season. The 2024 IPL season had a total viewership of 546 million in Star Sports and 620 million in JioCinema, registering a 18% increase from the previous edition.\n\nTeams\nThe same 10 teams from the previous season returned, with few changes to the team personnel."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_9",
+    "chunk_index": 9,
+    "text": "Personnel changes"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_10",
+    "chunk_index": 10,
+    "text": "The ten franchises retained 173 players for the 2024 IPL season, and seven players were traded across teams before the auction. On 11 December 2023, the IPL governing council released a list of 333 players, including 214 Indian and 119 foreign players who were available for the auction. The auction was held outside India for the first time, at the Coca-Cola Arena, Dubai, United Arab Emirates on 19 December 2023. 72 players were sold at the auction for a spend of ₹230 crore (US$24 million) including 30 overseas players"
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_11",
+    "chunk_index": 11,
+    "text": ". 72 players were sold at the auction for a spend of ₹230 crore (US$24 million) including 30 overseas players. Mitchell Starc became the most expensive player in the history of IPL when he was bought by Kolkata Knight Riders for ₹24.75 crore (US$2.6 million), surpassing ₹20.50 crore (US$2.1 million) paid by Sunrisers Hyderabad for Pat Cummins earlier in the same auction, and ₹18.50 crore (US$1.9 million) paid by Punjab Kings for Sam Curran in the 2023 auction."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_12",
+    "chunk_index": 12,
+    "text": "Venues\nThe league stage was played at 13 stadiums across India. The opening match was played at M.A. Chidambaram Stadium, Chennai. Delhi Capitals played their first two home games at the ACA-VDCA Cricket Stadium due to the Arun Jaitley Stadium in Delhi being unavailable immediately after hosting the 2024 Women's Premier League. The ACA Cricket Stadium and the HPCA Cricket Stadium hosted two home matches each for Rajasthan Royals and Punjab Kings respectively. The first two matches of the playoffs were played in Ahmedabad with Chennai hosting the final leg of the playoffs including the final."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_13",
+    "chunk_index": 13,
+    "text": "Opening ceremony\nIn January 2024, the BCCI invited bids for staging the opening ceremony. The following month, Kasi Viswanathan, the CEO of Chennai Super Kings stated that the opening ceremony would be held in Chennai by virtue of being the home of the defending champions. The opening ceremony took place on 22 March at the M. A. Chidambaram Stadium in Chennai and was followed by the opening match between Chennai Super Kings and Royal Challengers Bengaluru."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_14",
+    "chunk_index": 14,
+    "text": "Actors Tiger Shroff and Akshay Kumar promoted and performed for a song sequence from their film Bade Miyan Chote Miyan. Singer Sonu Nigam delivered a rendition of \"Vande Mataram\", followed by A. R. Rahman and Mohit Chauhan's joint-performance of \"Maa Tujhe Salaam\", and solo performances of \"Jai Ho\" and \"Masakali\" respectively. Singer Neeti Mohan also performed at the event."
+  },
+  {
+    "source_file": "q4_pages.json",
+    "question_id": "q4",
+    "original_question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+    "generated_query": "Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League",
+    "reason": "Retrieve specific match details from season article",
+    "source_type": "season",
+    "target_entity": "2024 Indian Premier League",
+    "detected_entities": {
+      "players": [],
+      "teams": [],
+      "years": [],
+      "matches": [],
+      "venues": []
+    },
+    "wikipedia_title": "2024 Indian Premier League",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "page_resolution": {
+      "resolved_title": "2024 Indian Premier League",
+      "resolution_method": "exact_title",
+      "search_results": []
+    },
+    "chunk_id": "q4_pages_2_15",
+    "chunk_index": 15,
+    "text": "League stage\nPoints table\nMatch summary\nFixtures\nPlayoffs\nThe playoffs were held from 21 to 26 May 2024. Qualifier 1 and Eliminator were played at the Narendra Modi Stadium in Ahmedabad. Qualifier 2 and the final were played at the M. A. Chidambaram Stadium in Chennai.\n\nBracket\nQualifier 1\nEliminator\nQualifier 2\nFinal\nStatistics and awards\nMost runs\nSource: ESPNcricinfo\n\nMost wickets\nSource: ESPNcricinfo\n\nMost Valuable Player\nSunil Narine won this season's Most Valuable Player award and became the first cricketer to win this award three times.\n\nSource: IPLT20\n\nEnd of season awards\nSource: SportStar\n\nReferences\nExternal links\nOfficial website\nTournament home at ESPNcricinfo"
+  }
+]

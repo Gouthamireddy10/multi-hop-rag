@@ -1,0 +1,33 @@
+{
+  "question_id": "q4",
+  "question": "Find a player whose pressure index scores show a clear dip followed by a recovery arc across a single season. Plot that arc, identify the match where the dip began, and find what the Wikipedia season article says about that match.",
+  "target_entities": ["2024 Indian Premier League", "Gujarat Titans", "Punjab Kings", "R Tewatia"],
+  "note": "AFTER fix + MMR: the duplicate-pair slots (q4_pages_0_0/q4_pages_2_0 and q4_pages_0_6/q4_pages_2_6 - 3 unique texts filling 5 slots) are gone. MMR's redundancy penalty now keeps q4_pages_2_0 (max_similarity_to_selected: 1.0, an exact duplicate of rank-1) out of the top-5, freeing two slots that surfaced genuine new Tewatia career chunks (q4_pages_1_0, q4_pages_1_2) instead.",
+  "labels": [
+    {
+      "chunk_id": "q4_pages_0_0",
+      "label": 0.5,
+      "reason": "2024 IPL season-page chunk (generic season intro/overview) - correct season and source type, but not specific to the Gujarat Titans vs Punjab Kings match where Tewatia's dip began."
+    },
+    {
+      "chunk_id": "q4_pages_1_0",
+      "label": 1.0,
+      "reason": "Rahul Tewatia bio chunk - 'plays for Haryana... and Gujarat Titans in the Indian Premier League. He is an all-rounder who bats left-handed and bowls right-arm leg-spin... received his maiden international call-up...' Directly identifies the target player (R Tewatia, recovery-arc subject) and his team (Gujarat Titans, the team in the dip match)."
+    },
+    {
+      "chunk_id": "q4_pages_1_2",
+      "label": 1.0,
+      "reason": "Rahul Tewatia IPL-highlights chunk - covers his record-equalling 5-sixes-in-an-over performance and being 'bought by the Gujarat Titans in the auction for the 2022 Indian Premier League tournament... hit consecutive sixes on the final two balls of the match.' Directly on-target: career-defining moments for the dip-arc subject with his dip-match team."
+    },
+    {
+      "chunk_id": "q4_pages_2_0",
+      "label": 0.5,
+      "reason": "Exact duplicate of q4_pages_0_0 - same generic 2024 season intro text, same partial relevance."
+    },
+    {
+      "chunk_id": "q4_pages_0_6",
+      "label": 0.5,
+      "reason": "2024 season-schedule-announcement chunk - correct season, tangentially useful for season context, but not about the specific dip-match or Tewatia."
+    }
+  ]
+}

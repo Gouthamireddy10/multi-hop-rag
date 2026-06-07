@@ -1,0 +1,366 @@
+--- PAGE 1 ---
+Data  Science  Intern  Assignment   Multi-Hop  RAG  System 
+ 
+Data  Sources  
+You  will  work  with  two  publicly  available  datasets.  No  scraping  required.  
+Structured  Data  Cricsheet  
+●  URL:  cricsheet.org/downloads  ●  Download  the  IPL  CSV  package  ●  Contains  ball-by-ball  data  with  match  metadata  venue,  date,  toss,  result,  player  names  ●  Use  any  3  consecutive  IPL  seasons  of  your  choice  
+Unstructured  Corpus  Wikipedia  
+●  IPL  season  articles  (the  3  seasons  you  chose)  ●  Player  Wikipedia  pages  for  any  player  you  reference  in  your  answers  ●  Team  Wikipedia  pages  for  all  IPL  franchises  ●  You  are  responsible  for  fetching  and  indexing  these  use  the  Wikipedia  API,  a  library  like  wikipedia-api,  or  direct  requests.  
+These  two  sources  together  should  be  sufficient  to  answer  all  5  questions.  In  case  using  any  
+additional
+ 
+sources
+ 
+of
+ 
+data,
+ 
+mention
+ 
+them
+ 
+explicitly.
+ 
+ 
+What  You  Need  to  Build  
+Part  1  Pressure  Index  
+Define  and  compute  a  Pressure  Index  for  each  delivery  in  the  Cricsheet  data.  
+●  Your  definition,  your  formula  ●  Must  use  at  least  3  variables  from  the  ball-by-ball  data  ●  Justify  why  each  variable  was  chosen  and  what  it  captures  ●  Validate  it  show  the  5  deliveries  with  the  highest  pressure  index  and  confirm  they  
+intuitively
+ 
+feel
+ 
+like
+ 
+high
+ 
+pressure
+ 
+moments
+ ●  Show  the  distribution  across  match  phases  powerplay,  middle  overs,  death  overs  
+The  reasoning  and  approach  matters  more.  A  simple  well-justified  formula  beats  a  complex  
+unjustified
+ 
+one.
+ 
+ 
+--- PAGE 2 ---
+Data  Science  Intern  Assignment   Part  2  Multi-Hop  RAG  Pipeline  
+Build  a  RAG  pipeline  that  answers  the  following  5  questions.  Each  question  requires  chaining  at  
+least
+ 
+3
+ 
+retrievals.
+ 
+No
+ 
+single
+ 
+chunk
+ 
+contains
+ 
+the
+ 
+full
+ 
+answer.
+ 
+Naive
+ 
+single-retrieval
+ 
+will
+ 
+fail.
+ 
+For  each  answer  show:  
+●  What  was  retrieved  at  each  hop  and  what  query  triggered  it  ●  How  the  final  answer  was  synthesised  from  those  retrievals  ●  Your  confidence  in  the  answer  and  why  
+The  5  Questions:  
+1.  Which  IPL  team  has  been  most  dependent  on  a  single  bowler  in  death  overs  across  your  
+3
+ 
+chosen
+ 
+seasons,
+ 
+and
+ 
+what
+ 
+does
+ 
+that
+ 
+bowler's
+ 
+Wikipedia
+ 
+page
+ 
+reveal
+ 
+about
+ 
+how
+ 
+they
+ 
+developed
+ 
+as
+ 
+a
+ 
+death-over
+ 
+specialist?
+ 2.  Find  the  match  where  momentum  shifted  most  dramatically  according  to  your  pressure  
+index.
+ 
+What
+ 
+does
+ 
+the
+ 
+Wikipedia
+ 
+season
+ 
+article
+ 
+say
+ 
+about
+ 
+that
+ 
+match
+ 
+and
+ 
+does
+ 
+it
+ 
+align
+ 
+with
+ 
+what
+ 
+your
+ 
+index
+ 
+found?
+ 3.  Which  batsman  performs  most  differently  when  your  pressure  index  is  in  the  top  10%  
+versus
+ 
+the
+ 
+bottom
+ 
+10%
+ 
+of
+ 
+its
+ 
+distribution?
+ 4.  Find  a  player  whose  pressure  index  scores  show  a  clear  dip  followed  by  a  recovery  arc  
+across
+ 
+a
+ 
+single
+ 
+season.
+ 
+Plot
+ 
+that
+ 
+arc,
+ 
+identify
+ 
+the
+ 
+match
+ 
+where
+ 
+the
+ 
+dip
+ 
+began,
+ 
+and
+ 
+find
+ 
+what
+ 
+the
+ 
+Wikipedia
+ 
+season
+ 
+article
+ 
+says
+ 
+about
+ 
+that
+ 
+match.
+ 5.  Build  a  pressure-proof  opening  pair  from  your  3  seasons  using  your  pressure  index.  
+Justify
+ 
+each
+ 
+selection
+ 
+with
+ 
+at
+ 
+least
+ 
+2
+ 
+data
+ 
+points
+ 
+per
+ 
+player
+ 
+one
+ 
+from
+ 
+Cricsheet
+ 
+stats,
+ 
+one
+ 
+from
+ 
+their
+ 
+Wikipedia
+ 
+page.
+ 
+ 
+Part  3  Break  Your  Own  Pipeline  
+Mandatory.  
+●  Find  2  specific  failure  modes  in  your  pipeline  wrong  chunk  retrieved,  question  thread  lost  
+across
+ 
+hops,
+ 
+confidently
+ 
+wrong
+ 
+answer
+ ●  Show  each  failure  with  the  actual  bad  output  the  wrong  query,  the  wrong  chunk,  the  
+wrong
+ 
+answer
+ ●  Fix  at  least  1  of  them  ●  Report  retrieval  precision  across  all  5  questions  before  and  after  your  fix  
+ 
+Technical  Constraints  
+--- PAGE 3 ---
+Data  Science  Intern  Assignment   ●  Any  LLM  API  your  choice  ●  Any  vector  database  or  retrieval  approach  FAISS,  Chroma,  pgvector,  anything  ●  Any  framework  or  none  LangChain,  LlamaIndex,  raw  API  calls,  all  valid  ●  Python  preferred,  not  mandatory  ●  Must  run  end  to  end  a  pipeline  that  errors  on  execution  is  an  automatic  fail  
+ 
+Submission  
+●  GitHub  repository  with  a  README  that  lets  us  run  the  pipeline  from  scratch  ●  All  5  questions  answered  with  full  retrieval  chain  shown  for  each  ●  Pressure  index  formula,  justification,  and  validation  output  ●  Part  3  failure  analysis  with  before  and  after  precision  numbers  ●  200  words  maximum  covering:  architecture  decisions,  what  you  would  improve  with  
+more
+ 
+time,
+ 
+what
+ 
+surprised
+ 
+you
+ 
+ 
+One  Last  Thing  
+There  is  no  correct  answer  to  any  of  the  5  questions.  We  are  not  checking  your  answers  against  
+a
+ 
+key.
+ 
+We
+ 
+are
+ 
+evaluating
+ 
+whether
+ 
+your
+ 
+pipeline
+ 
+produced
+ 
+a
+ 
+defensible
+ 
+answer
+ 
+with
+ 
+traceable
+ 
+evidence
+ 
+and
+ 
+whether
+ 
+you
+ 
+understand
+ 
+the
+ 
+difference
+ 
+between
+ 
+a
+ 
+retrieval
+ 
+that
+ 
+was
+ 
+correct
+ 
+and
+ 
+one
+ 
+that
+ 
+got
+ 
+lucky.
+ 

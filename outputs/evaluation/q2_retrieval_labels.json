@@ -1,0 +1,33 @@
+{
+  "question_id": "q2",
+  "question": "Find the match where momentum shifted most dramatically according to your pressure index. What does the Wikipedia season article say about that match and does it align with what your index found?",
+  "target_entities": ["2025 Indian Premier League", "Royal Challengers Bengaluru", "Sunrisers Hyderabad"],
+  "note": "AFTER fix: retrieval is now correctly scoped to question_id == 'q2' chunks only - the two cross-contaminated 2024-season chunks (q4_pages_0_0 / q4_pages_2_0) that previously leaked in from Q4's pool are gone, replaced by genuine Q2-scoped season-article content (q2_pages_0_0, q2_pages_2_40).",
+  "labels": [
+    {
+      "chunk_id": "q2_pages_1_0",
+      "label": 0.5,
+      "reason": "Royal Challengers Bengaluru team page - relevant franchise, but generic team background, not the 2025 season article or anything about the specific high-momentum-shift match."
+    },
+    {
+      "chunk_id": "q2_pages_2_0",
+      "label": 0.5,
+      "reason": "Sunrisers Hyderabad team page - relevant franchise, but again generic team background rather than season-article content about the actual match in question."
+    },
+    {
+      "chunk_id": "q2_pages_2_2",
+      "label": 0.5,
+      "reason": "Another Sunrisers Hyderabad team-background chunk; same issue as q2_pages_2_0 - relevant team, but not the season-article/match-specific content the question is chaining toward."
+    },
+    {
+      "chunk_id": "q2_pages_0_0",
+      "label": 0.5,
+      "reason": "Genuine '2025 Indian Premier League' season-article chunk (the exact source the question asks about): covers the season's start/suspension/resumption timeline. On-target as season-article context, but it is a general season overview and does not mention the specific RCB vs SRH momentum-shift match (1473503), so only partially useful for the 'does the article align with what your index found' comparison."
+    },
+    {
+      "chunk_id": "q2_pages_2_40",
+      "label": 0.0,
+      "reason": "Sunrisers Hyderabad chunk about stadium hosting history and a 2025 ticketing/ownership dispute - entity-relevant (SRH, 2025) but about off-field venue drama, not the match or its momentum shift; contributes nothing to answering the question."
+    }
+  ]
+}

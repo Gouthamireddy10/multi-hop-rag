@@ -1,0 +1,251 @@
+{
+  "question_id": "q5",
+  "generated_queries_file": "outputs\\generated_queries\\q5_wikipedia_queries.json",
+  "retrieval_method": {
+    "n_results_per_query": 5,
+    "deduplication": "chunk_id",
+    "candidate_scoring": "vector_similarity + 0.08 * keyword_score + entity_bonus",
+    "final_selection": "MMR (Maximal Marginal Relevance), lambda=0.6 - balances candidate relevance against embedding-similarity redundancy with chunks already selected, to avoid filling top-k with near-duplicate passages from the same source page",
+    "final_top_k": 5,
+    "fallback_strategy": [
+      "question_id + source_type",
+      "question_id only",
+      "no filter"
+    ]
+  },
+  "final_chunks": [
+    {
+      "chunk_id": "q5_pages_0_0",
+      "text": "Shubman Gill (born 8 September 1999) is an Indian international cricketer who plays for the India national team. Gill captains India in Tests and ODIs, the Gujarat Titans in the Indian Premier League and Punjab when he plays first-class cricket. He has also captained India in T20I. A right-handed batsman, Gill represents Punjab in domestic cricket.",
+      "metadata": {
+        "wikipedia_title": "Shubman Gill",
+        "generated_query": "Shubman Gill batting style",
+        "resolved_title": "Shubman Gill",
+        "source_file": "q5_pages.json",
+        "question_id": "q5",
+        "resolution_method": "manual_alias",
+        "reason": "To find information about Shubman Gill's batting style on his Wikipedia page",
+        "source_type": "player",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Shubman_Gill",
+        "chunk_index": 0,
+        "target_entity": "Shubman Gill"
+      },
+      "triggered_by_query": "Shubman Gill batting style",
+      "target_source_type": "player",
+      "target_entity": "Shubman Gill",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q5"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.2425587773323059,
+      "vector_similarity": 0.7574412226676941,
+      "keyword_score": 3,
+      "matched_keywords": [
+        "batsman",
+        "indian premier league",
+        "right-handed"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.147441222667694,
+      "mmr_score": 0.6,
+      "max_similarity_to_selected": 0.0
+    },
+    {
+      "chunk_id": "q5_pages_1_72",
+      "text": "2020 Indian Premier League\nFollowing the rescheduling of the 2020 IPL to the autumn due to the COVID-19 pandemic, Buttler was retained by the Rajasthan Royals. He started the campaign opening the batting before moving to the middle order to aid the \"balance of the team\". He scored 328 runs at an average of 33 with 2 half-centuries, including a match-winning 70* against Chennai Super Kings in Sheikh Zayed Stadium.",
+      "metadata": {
+        "question_id": "q5",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Jos_Buttler",
+        "generated_query": "JC Buttler IPL career",
+        "source_file": "q5_pages.json",
+        "target_entity": "JC Buttler",
+        "wikipedia_title": "Jos Buttler",
+        "reason": "To find information about JC Buttler's IPL career on his Wikipedia page",
+        "chunk_index": 72,
+        "source_type": "player",
+        "resolved_title": "Jos Buttler",
+        "resolution_method": "manual_alias"
+      },
+      "triggered_by_query": "JC Buttler IPL career",
+      "target_source_type": "player",
+      "target_entity": "JC Buttler",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q5"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.45627695322036743,
+      "vector_similarity": 0.5437230467796326,
+      "keyword_score": 5,
+      "matched_keywords": [
+        "opening",
+        "batting",
+        "runs",
+        "indian premier league",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0937230467796326,
+      "mmr_score": 0.3799,
+      "max_similarity_to_selected": 0.3592
+    },
+    {
+      "chunk_id": "q5_pages_1_77",
+      "text": "The Hundred\nIn April 2022, Buttler was retained by the Manchester Originals for the 2022 season of The Hundred.\n\n2022 SA20 League\nIn August 2022, Jos Buttler was drafted by Paarl Royals, a franchise owned by Royals Sports Group for US$500,000 in the inaugural season of the SA20 league. He is the highest-paid drafted player in the league along with Liam Livingstone.\n\n2023 Indian Premier League\nButtler was again retained by the Rajasthan Royals for the 2023 season. Buttler had a bittersweet season. He scored 392 runs in 14 game with half centuries. He also scored five ducks in the season, making him the player to be dismissed with most ducks in an IPL season.",
+      "metadata": {
+        "question_id": "q5",
+        "reason": "To find information about JC Buttler's IPL career on his Wikipedia page",
+        "source_file": "q5_pages.json",
+        "chunk_index": 77,
+        "wikipedia_title": "Jos Buttler",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Jos_Buttler",
+        "source_type": "player",
+        "target_entity": "JC Buttler",
+        "generated_query": "JC Buttler IPL career",
+        "resolved_title": "Jos Buttler",
+        "resolution_method": "manual_alias"
+      },
+      "triggered_by_query": "JC Buttler IPL career",
+      "target_source_type": "player",
+      "target_entity": "JC Buttler",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q5"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.39934688806533813,
+      "vector_similarity": 0.6006531119346619,
+      "keyword_score": 4,
+      "matched_keywords": [
+        "runs",
+        "indian premier league",
+        "ipl",
+        "franchise"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0706531119346618,
+      "mmr_score": 0.1929,
+      "max_similarity_to_selected": 0.7444
+    },
+    {
+      "chunk_id": "q5_pages_2_50",
+      "text": "Kohli is considered as an enterprising batsman, possessing technical abilities and a dynamic playing demeanour. His customarily batting position in ODl cricket is at number three, with a slightly open-chested stance, and a resolute grip on the bottom handle of his bat. He has been noted for his agile footwork, expansive range of strokes, and his propensity for adeptly orchestrating innings whilst thriving in high-pressure situations. In his batting technique, Kohli tends to favour playing grounded shots rather than attempting big hits. He is appreciated for his ability to execute wrist shots and his consistent prowess in the mid-wicket and cover region. Kohli has often expressed his admiration for the cover drive, which he considers to be his signature stroke",
+      "metadata": {
+        "target_entity": "V Kohli",
+        "generated_query": "V Kohli opening batter role",
+        "source_type": "player",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Virat_Kohli",
+        "wikipedia_title": "Virat Kohli",
+        "resolved_title": "Virat Kohli",
+        "question_id": "q5",
+        "chunk_index": 50,
+        "reason": "To find information about V Kohli's experience as an opening batter on his Wikipedia page",
+        "source_file": "q5_pages.json",
+        "resolution_method": "manual_alias"
+      },
+      "triggered_by_query": "V Kohli opening batter role",
+      "target_source_type": "player",
+      "target_entity": "V Kohli",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q5"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.33013635873794556,
+      "vector_similarity": 0.6698636412620544,
+      "keyword_score": 2,
+      "matched_keywords": [
+        "batting",
+        "batsman"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 0.9798636412620545,
+      "mmr_score": 0.1766,
+      "max_similarity_to_selected": 0.462
+    },
+    {
+      "chunk_id": "q5_pages_1_67",
+      "text": "2018 Indian Premier League\nIn January 2018, Buttler was bought by the Rajasthan Royals in the 2018 IPL auction for ₹44 million (US$459,000). Buttler had a difficult start for the Royals, making a high score of just 29 in his first seven innings. However, on being promoted to open the batting mid-tournament, his performances significantly improved. He subsequently became only the second batsman in IPL history to achieve five scores of fifty or more in consecutive matches. He made an unbeaten 95 from 60 balls against Chennai Super Kings, his highest score in the season at that time.",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Jos_Buttler",
+        "resolved_title": "Jos Buttler",
+        "generated_query": "JC Buttler IPL career",
+        "chunk_index": 67,
+        "source_type": "player",
+        "question_id": "q5",
+        "resolution_method": "manual_alias",
+        "target_entity": "JC Buttler",
+        "source_file": "q5_pages.json",
+        "reason": "To find information about JC Buttler's IPL career on his Wikipedia page",
+        "wikipedia_title": "Jos Buttler"
+      },
+      "triggered_by_query": "JC Buttler IPL career",
+      "target_source_type": "player",
+      "target_entity": "JC Buttler",
+      "used_filter": {
+        "$and": [
+          {
+            "question_id": {
+              "$eq": "q5"
+            }
+          },
+          {
+            "source_type": {
+              "$eq": "player"
+            }
+          }
+        ]
+      },
+      "distance": 0.4036816358566284,
+      "vector_similarity": 0.5963183641433716,
+      "keyword_score": 4,
+      "matched_keywords": [
+        "batting",
+        "batsman",
+        "indian premier league",
+        "ipl"
+      ],
+      "entity_bonus": 0.15,
+      "final_score": 1.0663183641433716,
+      "mmr_score": 0.1436,
+      "max_similarity_to_selected": 0.8523
+    }
+  ]
+}

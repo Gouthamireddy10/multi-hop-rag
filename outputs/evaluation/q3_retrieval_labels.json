@@ -1,0 +1,33 @@
+{
+  "question_id": "q3",
+  "question": "Which batsman performs most differently when your pressure index is in the top 10% versus the bottom 10% of its distribution?",
+  "target_entities": ["HH Pandya", "JC Buttler", "RR Pant"],
+  "note": "AFTER fix: retrieval is now correctly scoped to question_id == 'q3' chunks only - the cross-contaminated q5_pages_1_77 duplicate that previously leaked in from Q5's pool is gone, replaced by a genuine Q3-scoped Buttler chunk (q3_pages_1_72) with concrete season batting stats. Structured output's top_batter is HH Pandya (Hardik Pandya), interpretation 'worse_under_high_pressure'. retrieval_hint also names Buttler and Pant as comparison entities, so chunks about them aren't off-target by entity - but most retrieved content is generic career trivia rather than batting-style-under-pressure material.",
+  "labels": [
+    {
+      "chunk_id": "q3_pages_0_0",
+      "label": 1.0,
+      "reason": "Hardik Pandya player-page chunk discussing his batting style/role - directly matches the structured output's identified top_batter and the question's 'how does this batsman perform differently' angle."
+    },
+    {
+      "chunk_id": "q3_pages_1_77",
+      "label": 0.5,
+      "reason": "Jos Buttler chunk - he's named in the retrieval_hint's comparison entities, but this content is generic career/league trivia (The Hundred, SA20) rather than anything about batting performance under pressure."
+    },
+    {
+      "chunk_id": "q3_pages_1_72",
+      "label": 0.5,
+      "reason": "Jos Buttler 2020 IPL chunk with concrete season batting stats ('scored 328 runs at an average of 33 with 2 half-centuries... opening the batting'). Entity-relevant (named comparison batter in retrieval_hint) and more substantive than pure trivia, but still about season-aggregate form rather than the high-pressure-vs-low-pressure performance split the question asks about."
+    },
+    {
+      "chunk_id": "q3_pages_2_13",
+      "label": 0.5,
+      "reason": "Rishabh Pant chunk - named in retrieval_hint comparison entities, but again career-bio trivia ('form slump' narrative) rather than substantive pressure-performance material."
+    },
+    {
+      "chunk_id": "q3_pages_2_0",
+      "label": 0.5,
+      "reason": "Second Rishabh Pant chunk, similar generic biographical content - relevant entity, weak relevance to the specific 'performs differently under pressure' question."
+    }
+  ]
+}

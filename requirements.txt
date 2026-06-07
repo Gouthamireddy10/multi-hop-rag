@@ -1,0 +1,47 @@
+# Core data processing
+pandas
+numpy
+pyarrow
+
+# Data download / API calls
+requests
+beautifulsoup4
+wikipedia-api
+
+# Environment variables
+python-dotenv
+
+# Progress bars
+tqdm
+
+# Plotting
+matplotlib
+seaborn
+
+# Machine learning / embeddings
+scikit-learn
+sentence-transformers
+
+# Vector database
+chromadb
+
+# LLM API clients
+openai
+groq
+
+# LangChain - optional but useful for RAG
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+
+# Evaluation
+rapidfuzz
+
+# Notebooks
+jupyter
+ipykernel
+
+# Utilities
+pydantic

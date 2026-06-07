@@ -1,0 +1,37 @@
+{
+  "original_question": "Which IPL team has been most dependent on a single bowler in death overs across your 3 chosen seasons, and what does that bowler's Wikipedia page reveal about how they developed as a death-over specialist?",
+  "detected_entities": {
+    "players": [
+      "Arshdeep Singh",
+      "B Kumar",
+      "JJ Bumrah"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Royal Challengers Bengaluru"
+    ],
+    "years": []
+  },
+  "generated_queries": [
+    {
+      "query": "JJ Bumrah death overs bowling strategy",
+      "target_source_type": "player",
+      "target_entity": "JJ Bumrah",
+      "reason": "To understand how JJ Bumrah developed as a death-over specialist"
+    },
+    {
+      "query": "Mumbai Indians bowling performance in death overs",
+      "target_source_type": "team",
+      "target_entity": "Mumbai Indians",
+      "reason": "To analyze the team's dependence on a single bowler in death overs"
+    },
+    {
+      "query": "Arshdeep Singh yorker variations in IPL",
+      "target_source_type": "player",
+      "target_entity": "Arshdeep Singh",
+      "reason": "To compare the development of Arshdeep Singh as a death-over specialist with JJ Bumrah"
+    }
+  ],
+  "model": "llama-3.3-70b-versatile"
+}

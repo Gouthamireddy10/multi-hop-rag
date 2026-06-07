@@ -1,0 +1,41 @@
+{
+  "question_id": "q2",
+  "k": 5,
+  "strict_precision_at_k": 0.0,
+  "soft_precision_at_k": 0.4,
+  "strict_relevant_chunks": 0,
+  "soft_relevance_sum": 2.0,
+  "total_retrieved_chunks": 5,
+  "evaluated_chunks": [
+    {
+      "chunk_id": "q2_pages_1_0",
+      "label": 0.5,
+      "strict_relevant": false,
+      "soft_relevance": 0.5
+    },
+    {
+      "chunk_id": "q2_pages_2_0",
+      "label": 0.5,
+      "strict_relevant": false,
+      "soft_relevance": 0.5
+    },
+    {
+      "chunk_id": "q2_pages_2_2",
+      "label": 0.5,
+      "strict_relevant": false,
+      "soft_relevance": 0.5
+    },
+    {
+      "chunk_id": "q2_pages_0_0",
+      "label": 0.5,
+      "strict_relevant": false,
+      "soft_relevance": 0.5
+    },
+    {
+      "chunk_id": "q2_pages_2_40",
+      "label": 0.0,
+      "strict_relevant": false,
+      "soft_relevance": 0.0
+    }
+  ]
+}

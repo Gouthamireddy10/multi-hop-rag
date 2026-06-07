@@ -1,0 +1,110 @@
+====================================================================================================
+Q1
+--- chunk 1 | id=q1_pages_0_44 | qid=q1 | entity=JJ Bumrah | title=Jasprit Bumrah | type=player
+triggered_by: JJ Bumrah death overs bowling strategy
+text: Bowling style Bumrah gained prominence with his unorthodox action and hyperextended elbows. His run-up is short, the first part of which consists of small, stuttering strides. He has an anomalous, stiff-armed action yet generates high pace, and his unusual point of release makes it difficult for batters to read his bowling. Accordingly, the Indian team often uses him in powerplay and death overs. He bowls outside the off-stump, yorkers and short length balls frequently. According to former international bowler Shoaib Akhtar, Bumrah's bowling action has the potential to cause back injuries. Bum
+
+--- chunk 2 | id=q1_pages_1_22 | qid=q1 | entity=Mumbai Indians | title=Mumbai Indians | type=team
+triggered_by: Mumbai Indians bowling performance in death overs
+text: In the 2026 season, Mumbai Indians entered the tournament with Hardik Pandya continuing as captain. The team retained key players including Rohit Sharma, Jasprit Bumrah, and Suryakumar Yadav. The franchise strengthened its squad with the return of Trent Boult and the acquisition of Shardul Thakur during the player auction. The team aimed to rebuild after inconsistent performances in previous seasons while maintaining its core leadership group. The team clenched a dominating 6 wicket victory against the Kolkata Knight Riders, chasing down 221 runs in 19.1 overs. The team had won their opening m
+
+--- chunk 3 | id=q1_pages_0_50 | qid=q1 | entity=JJ Bumrah | title=Jasprit Bumrah | type=player
+triggered_by: JJ Bumrah death overs bowling strategy
+text: Mumbai Indians bowling coach and former New Zealand fast bowler Shane Bond said: "Boom's action, though unique, is repeatable. He has great control." Former Indian fast bowler Ashish Nehra also commented on Bumrah's bowling action, stating, "What you do in 75–80% of your run-up, nothing matters. It's the last 15–20%, the last four-five steps, which is the main thing. That is bowling. Bumrah runs differently, but in his last three-four steps – he is loading, front leg, back leg, everything is in alignment, and he is quick through the air."
+
+--- chunk 4 | id=q1_pages_1_17 | qid=q1 | entity=Mumbai Indians | title=Mumbai Indians | type=team
+triggered_by: Mumbai Indians bowling performance in death overs
+text: The 2019 season saw Mumbai Indians clinch a record-breaking fourth title by defeating Chennai Super Kings in the final by just one run. The match concluded with a dramatic final delivery where Lasith Malinga trapped Shardul Thakur lbw, with Chennai requiring two runs to win. During the league stage, several individual records were set, including Alzarri Joseph recording the best bowling figures in IPL history (6/12) on his debut against Sunrisers Hyderabad. Additionally, Hardik Pandya recorded the season's fastest fifty (off 17 balls) during a 91-run innings against Kolkata Knight Riders.
+
+--- chunk 5 | id=q1_pages_1_15 | qid=q1 | entity=Mumbai Indians | title=Mumbai Indians | type=team
+triggered_by: Mumbai Indians bowling performance in death overs
+text: In 2015, Mumbai Indians mirrored their previous year's start by losing four consecutive early matches. Despite losing Aaron Finch and Corey Anderson to injury, the team found success with the opening pair of Lendl Simmons and Parthiv Patel, supported by the arrival of pace bowler Mitchell McClenaghan. Mumbai won nine of their final ten games, culminating in a 41-run victory over Chennai Super Kings in the final to secure their second IPL title.
+
+====================================================================================================
+Q2
+--- chunk 1 | id=q2_pages_1_0 | qid=q1 | entity=Royal Challengers Bengaluru | title=Royal Challengers Bengaluru | type=team
+triggered_by: Royal Challengers Bengaluru 2025 season
+text: The Royal Challengers Bengaluru, also known as RCB, formerly the Royal Challengers Bangalore, are a professional Twenty20 cricket team based in Bengaluru, Karnataka, that competes in the Indian Premier League (IPL). They won their first title in 2025 and their second title in 2026. The team finished as the runners-up on three occasions in 2009, 2011, and 2016, and have also qualified for the playoffs in eleven of the nineteen seasons. As of 2026, the team is captained by Rajat Patidar and coached by Andy Flower. The franchise has competed in the Champions League Twenty20, finishing as runners-
+
+--- chunk 2 | id=q2_pages_2_0 | qid=q1 | entity=Sunrisers Hyderabad | title=Sunrisers Hyderabad | type=team
+triggered_by: Sunrisers Hyderabad 2025 IPL match 1473503
+text: The Sunrisers Hyderabad are a professional Twenty20 cricket team based in Hyderabad, Telangana, that competes in the Indian Premier League (IPL) . The franchise is owned by Kalanithi Maran of Sun Group and was founded in 2013 after the Hyderabad-based Deccan Chargers in erstwhile United Andhra Pradesh were terminated by the IPL. The team is coached by Daniel Vettori and captained by Pat Cummins. The home ground of the team is Rajiv Gandhi International Cricket Stadium.
+
+--- chunk 3 | id=q4_pages_0_0 | qid=q1 | entity=2024 Indian Premier League | title=2024 Indian Premier League | type=season
+triggered_by: 2025 Indian Premier League Royal Challengers Bengaluru vs Sunrisers Hyderabad
+text: The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions. In the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.  Background The Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India.
+
+--- chunk 4 | id=q4_pages_2_0 | qid=q1 | entity=2024 Indian Premier League | title=2024 Indian Premier League | type=season
+triggered_by: 2025 Indian Premier League Royal Challengers Bengaluru vs Sunrisers Hyderabad
+text: The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions. In the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.  Background The Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India.
+
+--- chunk 5 | id=q2_pages_2_2 | qid=q1 | entity=Sunrisers Hyderabad | title=Sunrisers Hyderabad | type=team
+triggered_by: Sunrisers Hyderabad 2025 IPL match 1473503
+text: . The team also holds the record for the highest-ever IPL total with 287 runs and holds many IPL batting records. David Warner is the leading run scorer for the team, having won the Orange Cap three times, in 2015, 2017, and 2019. Bhuvneshwar Kumar is the leading wicket-taker having won the Purple Cap twice, in 2016 and 2017. The COVID-19 pandemic impacted the brand value of the Sunrisers Hyderabad which saw a decline of 4 % to US$57.4 million in 2020 as the overall brand value of the IPL decreased to US$4.4 billion, according to Brand Finance.
+
+====================================================================================================
+Q3
+--- chunk 1 | id=q3_pages_0_0 | qid=q1 | entity=HH Pandya | title=Hardik Pandya | type=player
+triggered_by: Hardik Pandya batting style
+text: Hardik Himanshu Pandya (born 11 October 1993) is an Indian international cricketer who plays for the Indian cricket team. He is an all-rounder who is a right-handed middle order batsman and fast-medium bowler. He is considered one of the best all-rounders in the world in white-ball cricket. Pandya is the first fast-bowling all-rounder in T20Is to complete 1,000 runs and 100 wickets. He captains Mumbai Indians in the Indian Premier League and occasionally plays for Baroda in domestic cricket. He has captained the Indian team in white-ball cricket and was the vice captain of the team that won th
+
+--- chunk 2 | id=q3_pages_1_77 | qid=q1 | entity=JC Buttler | title=Jos Buttler | type=player
+triggered_by: Jos Buttler IPL career
+text: The Hundred In April 2022, Buttler was retained by the Manchester Originals for the 2022 season of The Hundred.  2022 SA20 League In August 2022, Jos Buttler was drafted by Paarl Royals, a franchise owned by Royals Sports Group for US$500,000 in the inaugural season of the SA20 league. He is the highest-paid drafted player in the league along with Liam Livingstone.  2023 Indian Premier League Buttler was again retained by the Rajasthan Royals for the 2023 season. Buttler had a bittersweet season. He scored 392 runs in 14 game with half centuries. He also scored five ducks in the season, making
+
+--- chunk 3 | id=q5_pages_1_77 | qid=q1 | entity=JC Buttler | title=Jos Buttler | type=player
+triggered_by: Jos Buttler IPL career
+text: The Hundred In April 2022, Buttler was retained by the Manchester Originals for the 2022 season of The Hundred.  2022 SA20 League In August 2022, Jos Buttler was drafted by Paarl Royals, a franchise owned by Royals Sports Group for US$500,000 in the inaugural season of the SA20 league. He is the highest-paid drafted player in the league along with Liam Livingstone.  2023 Indian Premier League Buttler was again retained by the Rajasthan Royals for the 2023 season. Buttler had a bittersweet season. He scored 392 runs in 14 game with half centuries. He also scored five ducks in the season, making
+
+--- chunk 4 | id=q3_pages_2_13 | qid=q1 | entity=RR Pant | title=Rishabh Pant | type=player
+triggered_by: Rishabh Pant role in batting order
+text: Form slump (2019–20) The 2019–20 home season was billed as an important season for Pant with MS Dhoni announcing a hiatus from international cricket. India went into the season in search of a new wicket-keeping mainstay with Pant as one of the front-runners. However, ordinary performances from the left-hander and the emergence of KL Rahul as a wicket-keeping option meant that Pant slipped down the pecking order. A dismal show in the 2020 IPL season didn't help either. Pant, who had scored a cumulative 1172 runs with a strike rate of 168 in the last two seasons, only managed to amass 343 runs w
+
+--- chunk 5 | id=q3_pages_2_0 | qid=q1 | entity=RR Pant | title=Rishabh Pant | type=player
+triggered_by: Rishabh Pant role in batting order
+text: Rishabh Rajendra Pant (Hindi: [ɾɪˈʂʌbʰ ɾaː'dʒeːd̪ɾə pʌnt̪]; born 4 October 1997) is an Indian international cricketer who plays for the Indian national team as a wicket-keeper batter. He plays for the Lucknow Super Giants in the Indian Premier League and Delhi in domestic cricket. Pant became the most expensive player in the history of the Indian Premier League when he was bought for ₹27.00 crore (US$2.8 million) by the Lucknow Super Giants in the 2025 league auction. He was a member of the Indian team that won the 2024 T20 World Cup and 2025 Champions Trophy. He was the vice-captain of the In
+
+====================================================================================================
+Q4
+--- chunk 1 | id=q4_pages_0_0 | qid=q1 | entity=2024 Indian Premier League | title=2024 Indian Premier League | type=season
+triggered_by: 2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary
+text: The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions. In the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.  Background The Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India.
+
+--- chunk 2 | id=q4_pages_2_0 | qid=q1 | entity=2024 Indian Premier League | title=2024 Indian Premier League | type=season
+triggered_by: 2024 Indian Premier League Gujarat Titans vs Punjab Kings match summary
+text: The 2024 Indian Premier League (also known as IPL 17 and branded as TATA IPL 2024) was the 17th edition of the Indian Premier League. The tournament featured ten teams competing in 74 matches from 22 March to 26 May 2024. It was held across 13 cities in India, with Chennai hosting the opening ceremony and the final as the defending champions. In the final, Kolkata Knight Riders defeated Sunrisers Hyderabad by 8 wickets to win their third IPL title.  Background The Indian Premier League is a franchise Twenty20 cricket league held in India, organized by the Board of Control for Cricket in India.
+
+--- chunk 3 | id=q4_pages_1_1 | qid=q1 | entity=R Tewatia | title=Rahul Tewatia | type=player
+triggered_by: R Tewatia performance in 2024 Indian Premier League
+text: Indian Premier League Rahul Tewatia made his IPL debut for Rajasthan Royals in 2014. Before the 2014 Indian Premier League, the Rajasthan Royals bought Tewatia. He also made his T20 debut representing Rajasthan Royals in the 2014 IPL. In February 2017, he was bought by the Kings XI Punjab team for the 2017 Indian Premier League. In January 2018, he was bought by the Delhi Daredevils now Delhi Capitals in the 2018 IPL auction. During the 2019 Indian Premier League, he also set the joint record for taking the most catches (4) by a non-wicket keeper in an IPL innings. In November 2019, before the
+
+--- chunk 4 | id=q4_pages_0_6 | qid=q1 | entity=2024 Indian Premier League | title=2024 Indian Premier League | type=season
+triggered_by: Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League
+text: A part of the schedule of the season's fixtures was announced on 22 February 2024 which included the schedule for the first 17 days, consisting of 21 matches. The opening match of the tournament was to be played on 22 March at the M. A. Chidambaram Stadium in Chennai between defending champions Chennai Super Kings and the Royal Challengers Bengaluru. The remaining fixtures were announced on 25 March with the last group match to be played between Rajasthan Royals and Kolkata Knight Riders on 19 May at ACA Stadium, Guwahati. It was announced that both Qualifier 1 and Eliminator would be played a
+
+--- chunk 5 | id=q4_pages_2_6 | qid=q1 | entity=2024 Indian Premier League | title=2024 Indian Premier League | type=season
+triggered_by: Gujarat Titans vs Punjab Kings match at Narendra Modi Stadium in 2024 Indian Premier League
+text: A part of the schedule of the season's fixtures was announced on 22 February 2024 which included the schedule for the first 17 days, consisting of 21 matches. The opening match of the tournament was to be played on 22 March at the M. A. Chidambaram Stadium in Chennai between defending champions Chennai Super Kings and the Royal Challengers Bengaluru. The remaining fixtures were announced on 25 March with the last group match to be played between Rajasthan Royals and Kolkata Knight Riders on 19 May at ACA Stadium, Guwahati. It was announced that both Qualifier 1 and Eliminator would be played a
+
+====================================================================================================
+Q5
+--- chunk 1 | id=q5_pages_0_0 | qid=q1 | entity=Shubman Gill | title=Shubman Gill | type=player
+triggered_by: Shubman Gill batting style
+text: Shubman Gill (born 8 September 1999) is an Indian international cricketer who plays for the India national team. Gill captains India in Tests and ODIs, the Gujarat Titans in the Indian Premier League and Punjab when he plays first-class cricket. He has also captained India in T20I. A right-handed batsman, Gill represents Punjab in domestic cricket.
+
+--- chunk 2 | id=q3_pages_1_77 | qid=q1 | entity=JC Buttler | title=Jos Buttler | type=player
+triggered_by: JC Buttler IPL career
+text: The Hundred In April 2022, Buttler was retained by the Manchester Originals for the 2022 season of The Hundred.  2022 SA20 League In August 2022, Jos Buttler was drafted by Paarl Royals, a franchise owned by Royals Sports Group for US$500,000 in the inaugural season of the SA20 league. He is the highest-paid drafted player in the league along with Liam Livingstone.  2023 Indian Premier League Buttler was again retained by the Rajasthan Royals for the 2023 season. Buttler had a bittersweet season. He scored 392 runs in 14 game with half centuries. He also scored five ducks in the season, making
+
+--- chunk 3 | id=q5_pages_1_77 | qid=q1 | entity=JC Buttler | title=Jos Buttler | type=player
+triggered_by: JC Buttler IPL career
+text: The Hundred In April 2022, Buttler was retained by the Manchester Originals for the 2022 season of The Hundred.  2022 SA20 League In August 2022, Jos Buttler was drafted by Paarl Royals, a franchise owned by Royals Sports Group for US$500,000 in the inaugural season of the SA20 league. He is the highest-paid drafted player in the league along with Liam Livingstone.  2023 Indian Premier League Buttler was again retained by the Rajasthan Royals for the 2023 season. Buttler had a bittersweet season. He scored 392 runs in 14 game with half centuries. He also scored five ducks in the season, making
+
+--- chunk 4 | id=q5_pages_2_50 | qid=q1 | entity=V Kohli | title=Virat Kohli | type=player
+triggered_by: V Kohli opening batter role
+text: Kohli is considered as an enterprising batsman, possessing technical abilities and a dynamic playing demeanour. His customarily batting position in ODl cricket is at number three, with a slightly open-chested stance, and a resolute grip on the bottom handle of his bat. He has been noted for his agile footwork, expansive range of strokes, and his propensity for adeptly orchestrating innings whilst thriving in high-pressure situations. In his batting technique, Kohli tends to favour playing grounded shots rather than attempting big hits. He is appreciated for his ability to execute wrist shots a
+
+--- chunk 5 | id=q5_pages_0_2 | qid=q1 | entity=Shubman Gill | title=Shubman Gill | type=player
+triggered_by: Shubman Gill batting style
+text: As vice-captain of the Indian under-19 team, Gill scored 372 runs at an average of 124.00 in the 2018 Under-19 Cricket World Cup, where he played a crucial role in India's fourth title win, earning the edition's Player of the Tournament award. His unbeaten 102 in the semi-final against Pakistan U-19 drew praise from batting greats such as Rahul Dravid, Sachin Tendulkar, VVS Laxman, and Sourav Ganguly. Shubman Gill was named ICC Men’s Player of the Month four times — in January 2023, September 2023, February 2025, and July 2025. He is also the first male player to win the award four times. He w
+

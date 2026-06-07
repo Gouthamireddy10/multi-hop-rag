@@ -1,0 +1,66 @@
+{
+  "original_question": "Find the match where momentum shifted most dramatically according to your pressure index. What does the Wikipedia season article say about that match and does it align with what your index found?",
+  "detected_entities": {
+    "players": [
+      "DL Chahar",
+      "E Malinga",
+      "Harshit Rana",
+      "JJ Bumrah",
+      "Yash Dayal"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "years": [
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "matches": [
+      "1426300",
+      "1426309",
+      "1473482",
+      "1473503",
+      "1529301",
+      "2024 IPL match 1426300: Delhi Capitals vs Royal Challengers Bengaluru",
+      "2024 IPL match 1426309: Sunrisers Hyderabad vs Kolkata Knight Riders",
+      "2025 IPL match 1473482: Lucknow Super Giants vs Mumbai Indians",
+      "2025 IPL match 1473503: Royal Challengers Bengaluru vs Sunrisers Hyderabad",
+      "2026 IPL match 1529301: Punjab Kings vs Mumbai Indians"
+    ],
+    "venues": [
+      "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "M Chinnaswamy Stadium, Bengaluru",
+      "Narendra Modi Stadium, Ahmedabad",
+      "Wankhede Stadium, Mumbai"
+    ]
+  },
+  "generated_queries": [
+    {
+      "query": "2025 Indian Premier League Royal Challengers Bengaluru vs Sunrisers Hyderabad",
+      "target_source_type": "season",
+      "target_entity": "2025 Indian Premier League",
+      "reason": "Retrieve season article context about the specific match"
+    },
+    {
+      "query": "Royal Challengers Bengaluru 2025 season",
+      "target_source_type": "team",
+      "target_entity": "Royal Challengers Bengaluru",
+      "reason": "Understand team performance in the 2025 season"
+    },
+    {
+      "query": "Sunrisers Hyderabad 2025 IPL match 1473503",
+      "target_source_type": "team",
+      "target_entity": "Sunrisers Hyderabad",
+      "reason": "Find team-specific information about the match"
+    }
+  ],
+  "model": "llama-3.3-70b-versatile"
+}

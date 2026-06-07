@@ -1,0 +1,31 @@
+{
+  "original_question": "Which batsman performs most differently when your pressure index is in the top 10% versus the bottom 10% of its distribution?",
+  "detected_entities": {
+    "players": [],
+    "teams": [],
+    "years": [],
+    "matches": [],
+    "venues": []
+  },
+  "generated_queries": [
+    {
+      "query": "Hardik Pandya batting style",
+      "target_source_type": "player",
+      "target_entity": "HH Pandya",
+      "reason": "Understand Pandya's overall batting approach"
+    },
+    {
+      "query": "Jos Buttler IPL career",
+      "target_source_type": "player",
+      "target_entity": "JC Buttler",
+      "reason": "Examine Buttler's performance in high-pressure IPL matches"
+    },
+    {
+      "query": "Rishabh Pant role in batting order",
+      "target_source_type": "player",
+      "target_entity": "RR Pant",
+      "reason": "Determine Pant's typical position and pressure situations"
+    }
+  ],
+  "model": "llama-3.3-70b-versatile"
+}

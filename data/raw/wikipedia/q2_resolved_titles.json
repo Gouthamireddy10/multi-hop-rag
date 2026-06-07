@@ -1,0 +1,20 @@
+{
+  "2025 Indian Premier League": {
+    "source_type": "season",
+    "resolved_title": "2025 Indian Premier League",
+    "resolution_method": "exact_title",
+    "url": "https://en.wikipedia.org/wiki/2025_Indian_Premier_League"
+  },
+  "Royal Challengers Bengaluru": {
+    "source_type": "team",
+    "resolved_title": "Royal Challengers Bengaluru",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru"
+  },
+  "Sunrisers Hyderabad": {
+    "source_type": "team",
+    "resolved_title": "Sunrisers Hyderabad",
+    "resolution_method": "manual_alias",
+    "url": "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad"
+  }
+}
