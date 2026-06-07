@@ -1,6 +1,32 @@
-# Part 3 — Failure Analysis: `question_id` Mismatch (Bug #1)
+# Part 3 — Failure Analysis
 
-## The bug
+Three changes went into the retrieval pipeline between the "before" and
+"after" runs:
+
+1. **Bug #1 — `question_id` mismatch** (detailed below): every chunk was
+   mistagged `"q1"`, so retrieval for q2–q5 ran against an unscoped,
+   cross-contaminated pool.
+2. **Bug #2 — over-aggressive structured-evidence filtering**:
+   `format_structured_evidence()` used a Q1-shaped field allowlist, so for
+   q2–q5 most of the structured answer fields (`top_match`, `top_batter`,
+   `top_arc`, `selected_opening_pair`, etc.) were silently dropped before
+   reaching the LLM — leaving it with too little structured context, so it
+   would respond that it "did not have sufficient context to answer." Fix:
+   replaced the allowlist with a generic pass-through of all non-null fields
+   (capped recursively to stay under Groq's 12K-token request limit).
+3. **MMR re-ranking** added on top of both fixes: final top-5 selection now
+   uses Maximal Marginal Relevance (λ = 0.6) instead of plain top-k by
+   relevance score, penalizing near-duplicate chunks.
+
+The Precision@5 comparison at the end reflects **before any of this** (no
+bug fixes, plain top-k retrieval) vs. **after all three changes** (both bugs
+fixed + MMR re-ranking).
+
+---
+
+## Bug #1 — `question_id` mismatch
+
+### The bug
 
 Every chunk fetched and embedded for **every** question (q1–q5) was tagged
 `"question_id": "q1"` in its metadata — a hardcoded literal copy-pasted across
@@ -19,7 +45,7 @@ ended up pooled into **one shared Chroma collection**
 `question_id: "q1"` tag, regardless of which question they were actually
 fetched for.
 
-## Why it didn't immediately crash
+### Why it didn't immediately crash
 
 `query_chroma_with_fallback()` tries scoping filters in order:
 
@@ -52,7 +78,7 @@ question; that safety net was completely dead, and it only became *visible* as
 a failure when two questions' source material was close enough in embedding
 space for the wrong question's chunk to outrank the right one.
 
-## Where it visibly broke: cross-contamination
+### Where it visibly broke: cross-contamination
 
 - **Q2** (needed the *"2025 Indian Premier League"* season article for the
   RCB vs SRH match) instead retrieved duplicated chunks from the
@@ -66,24 +92,24 @@ space for the wrong question's chunk to outrank the right one.
   in their top-5 — direct evidence both questions were drawing from the same
   undifferentiated pool rather than their own fetched material.
 
-## Root cause & fix
+### Root cause & fix
 
 Hardcoded `"question_id": "q1"` string literals in the per-question Wikipedia
 fetch scripts, never parameterized when the scripts were duplicated for
 q2–q5. **Fix:** corrected the `question_id` value written at every
 `fetched_pages.append({...})` call site to match the question actually being
 fetched, then fully re-ran chunk → embed → retrieve for all five questions so
-the vector-store metadata reflects the corrected tags. Retrieval was also
-upgraded from plain top-k-by-relevance to **MMR re-ranking** (λ = 0.6),
-penalizing near-duplicate chunks (e.g. the same Wikipedia section chunked
-twice under different source indices).
+the vector-store metadata reflects the corrected tags.
+
+---
 
 ## Before vs. after — Precision@5
 
-Manually labeled chunk relevance (1.0 = directly relevant, 0.5 = partially
-relevant/tangential, 0.0 = off-target), scored two ways:
-**strict** = fraction of chunks with label == 1.0; **soft** = average label
-value across the top-5.
+"Before" = no bug fixes, plain top-k-by-relevance retrieval. "After" = both
+bugs fixed **and** MMR re-ranking in place. Manually labeled chunk relevance
+(1.0 = directly relevant, 0.5 = partially relevant/tangential, 0.0 =
+off-target), scored two ways: **strict** = fraction of chunks with
+label == 1.0; **soft** = average label value across the top-5.
 
 | Question | Strict P@5 (before → after) | Soft P@5 (before → after) |
 |---|---|---|
